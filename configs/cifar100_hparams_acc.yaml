@@ -1,0 +1,12 @@
+# Candidates of the seed-0 grid search (results/hparam_search.log) with the highest
+# average online accuracy, used only for the deviation analysis (--mode table_acc).
+stationary:
+  kf_stationary: {s2_w: 10.0, s2: 0.01, lr_alpha: 0.01}
+  kf_fixed_gamma: {s2_w: 0.1, s2: 0.01, lr_alpha: 0.01}
+  kf_learned: {s2_w: 0.1, s2: 0.01, lr_alpha: 0.0, gamma_init: 0.999, lr_gamma: 0.001}
+  online_sgd: {lr: 50.0}
+non_stationary:
+  kf_stationary: {s2_w: 10.0, s2: 0.01, lr_alpha: 0.0}
+  kf_fixed_gamma: {s2_w: 0.1, s2: 0.01, lr_alpha: 0.01}
+  kf_learned: {s2_w: 0.1, s2: 0.01, lr_alpha: 0.0, gamma_init: 0.999, lr_gamma: 0.001}
+  online_sgd: {lr: 5.0}

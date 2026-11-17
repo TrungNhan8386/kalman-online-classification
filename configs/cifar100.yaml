@@ -1,4 +1,4 @@
-seed: 0
+seeds: [0, 1, 2]
 wandb:
   entity: nhan-ng-hcmus
   project: kalman-online-classification
@@ -7,8 +7,17 @@ data:
   hf_dataset: uoft-cs/cifar100
   label_column: fine_label
   features_dir: features
-  backbone: resnet18    # TODO: đối chiếu backbone với paper
-  # TODO: mô tả protocol non-stationary (thứ tự dữ liệu) đúng như paper
-model:
-  method: sgd
-  lr: 0.01
+  backbone: resnet18      # randomly initialised and kept fixed (Sec. 4.2.1)
+  chunk_size: 10          # App. F.4
+  num_tasks: 10           # Split-CIFAR100 for the non-stationary stream
+features:                 # App. F.3, Table 3
+  stationary:     {bias: false, normalize: true, always_markov: false}
+  non_stationary: {bias: true,  normalize: true, always_markov: true}
+variants:                 # rows of Table 1, "No backbone finetuning"
+  kf_stationary:   {method: kalman, gamma_init: 1.0,   learn_gamma: false}
+  kf_fixed_gamma:  {method: kalman, gamma_init: 0.999, learn_gamma: false}
+  kf_learned:      {method: kalman, learn_gamma: true}
+  online_sgd:      {method: sgd}
+# Hyperparameters chosen by the MDL criterion (highest cumulative log-probability) on
+# seed 0, as the paper does; written by scripts/select_hparams.py.
+hparams_file: configs/cifar100_hparams.yaml
