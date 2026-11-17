@@ -1,0 +1,591 @@
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from C:\Users\HP\_netrc.
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from C:\Users\HP\_netrc.
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from C:\Users\HP\_netrc.
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from C:\Users\HP\_netrc.
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from C:\Users\HP\_netrc.
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from C:\Users\HP\_netrc.
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from C:\Users\HP\_netrc.
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from C:\Users\HP\_netrc.
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from C:\Users\HP\_netrc.
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from C:\Users\HP\_netrc.
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from C:\Users\HP\_netrc.
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from C:\Users\HP\_netrc.
+wandb: Currently logged in as: nhan-ng (nhan-ng-hcmus) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: Currently logged in as: nhan-ng (nhan-ng-hcmus) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: Currently logged in as: nhan-ng (nhan-ng-hcmus) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: Currently logged in as: nhan-ng (nhan-ng-hcmus) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: Currently logged in as: nhan-ng (nhan-ng-hcmus) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: Currently logged in as: nhan-ng (nhan-ng-hcmus) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: Currently logged in as: nhan-ng (nhan-ng-hcmus) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: Currently logged in as: nhan-ng (nhan-ng-hcmus) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run kz2ap9q5
+wandb: Currently logged in as: nhan-ng (nhan-ng-hcmus) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: Currently logged in as: nhan-ng (nhan-ng-hcmus) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: Currently logged in as: nhan-ng (nhan-ng-hcmus) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: Currently logged in as: nhan-ng (nhan-ng-hcmus) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run yf17qjcc
+wandb: setting up run gfd3hu58
+wandb: setting up run 6jokcjhf
+wandb: setting up run p038mgku
+wandb: setting up run du3ahnvu
+wandb: setting up run dh1xe1t1
+wandb: setting up run 91xjj5eu
+wandb: setting up run e43dvuzk
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261117_214810-gfd3hu58
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-kf_fixed_gamma-accsel-seed2
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/gfd3hu58
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261117_214810-91xjj5eu
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-online_sgd-accsel-seed1
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/91xjj5eu
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261117_214810-6jokcjhf
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-kf_learned-accsel-seed1
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/6jokcjhf
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261117_214810-du3ahnvu
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-kf_stationary-accsel-seed2
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/du3ahnvu
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261117_214810-dh1xe1t1
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-online_sgd-accsel-seed2
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/dh1xe1t1
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261117_214810-kz2ap9q5
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-online_sgd-accsel-seed0
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/kz2ap9q5
+wandb: setting up run yc9wnz5j
+wandb: setting up run ahg3btq8
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261117_214811-ahg3btq8
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-kf_stationary-accsel-seed0
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/ahg3btq8
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261117_214811-e43dvuzk
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-kf_learned-accsel-seed2
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/e43dvuzk
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261117_214811-2nqfqn2u
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-kf_learned-accsel-seed0
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/2nqfqn2u
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261117_214810-yf17qjcc
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-kf_fixed_gamma-accsel-seed0
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/yf17qjcc
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261117_214810-p038mgku
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-kf_stationary-accsel-seed1
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/p038mgku
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261117_214811-yc9wnz5j
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-kf_fixed_gamma-accsel-seed1
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/yc9wnz5j
+wandb: updating run metadata
+wandb: updating run metadata
+wandb: updating run metadata
+wandb: uploading wandb-summary.json; uploading config.yaml
+wandb: uploading config.yaml; uploading wandb-summary.json
+wandb: uploading config.yaml; uploading wandb-summary.json
+wandb: 
+wandb: Run summary:
+wandb:              avg_log_prob -4.35233
+wandb:       avg_online_accuracy 0.05132
+wandb:                 data_seen 50000
+wandb:        final_avg_log_prob -4.35233
+wandb: final_avg_online_accuracy 0.05132
+wandb:                     gamma nan
+wandb: 
+wandb:  View run stationary-online_sgd-accsel-seed1 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/91xjj5eu
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261117_214810-91xjj5eu\logs
+wandb: 
+wandb: Run summary:
+wandb:              avg_log_prob -4.36351
+wandb:       avg_online_accuracy 0.05524
+wandb:                 data_seen 50000
+wandb:        final_avg_log_prob -4.36351
+wandb: final_avg_online_accuracy 0.05524
+wandb:                     gamma nan
+wandb: 
+wandb:  View run stationary-online_sgd-accsel-seed0 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/kz2ap9q5
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261117_214810-kz2ap9q5\logs
+wandb: uploading history steps 99-99, summary
+wandb: 
+wandb: Run summary:
+wandb:              avg_log_prob -4.39159
+wandb:       avg_online_accuracy 0.04898
+wandb:                 data_seen 50000
+wandb:        final_avg_log_prob -4.39159
+wandb: final_avg_online_accuracy 0.04898
+wandb:                     gamma nan
+wandb: 
+wandb:  View run stationary-online_sgd-accsel-seed2 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/dh1xe1t1
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261117_214810-dh1xe1t1\logs
+wandb: setting up run izervqcd
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261117_214837-izervqcd
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run non_stationary-kf_stationary-accsel-seed0
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/izervqcd
+wandb: setting up run j2mlt24t
+wandb: setting up run a4k8s1cg
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261117_214837-a4k8s1cg
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run non_stationary-kf_fixed_gamma-accsel-seed0
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/a4k8s1cg
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261117_214837-j2mlt24t
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run non_stationary-kf_learned-accsel-seed0
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/j2mlt24t
+wandb: updating run metadata
+wandb: uploading wandb-summary.json; uploading config.yaml
+wandb: uploading history steps 99-99, summary
+wandb: 
+wandb: Run summary:
+wandb:              avg_log_prob -4.57887
+wandb:       avg_online_accuracy 0.12222
+wandb:                 data_seen 50000
+wandb:        final_avg_log_prob -4.57887
+wandb: final_avg_online_accuracy 0.12222
+wandb:                     gamma 0.9998
+wandb: 
+wandb:  View run stationary-kf_learned-accsel-seed2 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/e43dvuzk
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261117_214811-e43dvuzk\logs
+wandb: updating run metadata
+wandb: setting up run 9gni6p88
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261117_214952-9gni6p88
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run non_stationary-online_sgd-accsel-seed0
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/9gni6p88
+wandb: uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run summary:
+wandb:              avg_log_prob -4.57833
+wandb:       avg_online_accuracy 0.12914
+wandb:                 data_seen 50000
+wandb:        final_avg_log_prob -4.57833
+wandb: final_avg_online_accuracy 0.12914
+wandb:                     gamma 0.99992
+wandb: 
+wandb:  View run stationary-kf_learned-accsel-seed1 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/6jokcjhf
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261117_214810-6jokcjhf\logs
+wandb: setting up run 7wkwtt7c
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261117_214956-7wkwtt7c
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run non_stationary-kf_stationary-accsel-seed1
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/7wkwtt7c
+wandb: updating run metadata
+wandb: updating run metadata; uploading history steps 88-99, summary
+wandb: updating run metadata
+wandb: uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run summary:
+wandb:              avg_log_prob -4.57673
+wandb:       avg_online_accuracy 0.12846
+wandb:                 data_seen 50000
+wandb:        final_avg_log_prob -4.57673
+wandb: final_avg_online_accuracy 0.12846
+wandb:                     gamma 0.99972
+wandb: 
+wandb:  View run stationary-kf_learned-accsel-seed0 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/2nqfqn2u
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261117_214811-2nqfqn2u\logs
+wandb: setting up run baz476lu
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261117_215004-baz476lu
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run non_stationary-kf_fixed_gamma-accsel-seed1
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/baz476lu
+wandb: updating run metadata
+wandb: uploading wandb-summary.json
+wandb: uploading history steps 0-99, summary; uploading config.yaml
+wandb: uploading data
+wandb: 
+wandb: Run summary:
+wandb:              avg_log_prob -2.42623
+wandb:       avg_online_accuracy 0.15314
+wandb:                 data_seen 50000
+wandb:        final_avg_log_prob -2.42623
+wandb: final_avg_online_accuracy 0.15314
+wandb:                     gamma nan
+wandb: 
+wandb:  View run non_stationary-online_sgd-accsel-seed0 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/9gni6p88
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261117_214952-9gni6p88\logs
+wandb: setting up run 28rvqt75
+wandb: updating run metadata
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261117_215013-28rvqt75
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run non_stationary-kf_learned-accsel-seed1
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/28rvqt75
+wandb: uploading wandb-summary.json; uploading config.yaml
+wandb: uploading config.yaml
+wandb: uploading history steps 93-99, summary
+wandb: 
+wandb: Run summary:
+wandb:              avg_log_prob -4.53627
+wandb:       avg_online_accuracy 0.12706
+wandb:                 data_seen 50000
+wandb:        final_avg_log_prob -4.53627
+wandb: final_avg_online_accuracy 0.12706
+wandb:                     gamma 1
+wandb: 
+wandb:  View run non_stationary-kf_stationary-accsel-seed0 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/izervqcd
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261117_214837-izervqcd\logs
+wandb: setting up run mh36xein
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261117_215019-mh36xein
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run non_stationary-online_sgd-accsel-seed1
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/mh36xein
+wandb: updating run metadata
+wandb: uploading wandb-summary.json; uploading config.yaml
+wandb: uploading history steps 99-99, summary
+wandb: 
+wandb: Run summary:
+wandb:              avg_log_prob -4.21244
+wandb:       avg_online_accuracy 0.0904
+wandb:                 data_seen 50000
+wandb:        final_avg_log_prob -4.21244
+wandb: final_avg_online_accuracy 0.0904
+wandb:                     gamma 0.999
+wandb: 
+wandb:  View run stationary-kf_fixed_gamma-accsel-seed2 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/gfd3hu58
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261117_214810-gfd3hu58\logs
+wandb: updating run metadata
+wandb: updating run metadata
+wandb: setting up run cvzfn9ui
+wandb: updating run metadata
+wandb: uploading wandb-summary.json; uploading config.yaml
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261117_215034-cvzfn9ui
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run non_stationary-kf_stationary-accsel-seed2
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/cvzfn9ui
+wandb: 
+wandb: Run summary:
+wandb:              avg_log_prob -3.93557
+wandb:       avg_online_accuracy 0.14288
+wandb:                 data_seen 50000
+wandb:        final_avg_log_prob -3.93557
+wandb: final_avg_online_accuracy 0.14288
+wandb:                     gamma 1
+wandb: 
+wandb:  View run stationary-kf_stationary-accsel-seed2 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/du3ahnvu
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261117_214810-du3ahnvu\logs
+wandb: uploading wandb-summary.json; uploading config.yaml
+wandb: uploading wandb-summary.json
+wandb: uploading history steps 0-99, summary
+wandb: 
+wandb: Run summary:
+wandb:              avg_log_prob -3.92414
+wandb:       avg_online_accuracy 0.14462
+wandb:                 data_seen 50000
+wandb:        final_avg_log_prob -3.92414
+wandb: final_avg_online_accuracy 0.14462
+wandb:                     gamma 1
+wandb: 
+wandb:  View run stationary-kf_stationary-accsel-seed1 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/p038mgku
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261117_214810-p038mgku\logs
+wandb: 
+wandb: Run summary:
+wandb:              avg_log_prob -2.44201
+wandb:       avg_online_accuracy 0.14376
+wandb:                 data_seen 50000
+wandb:        final_avg_log_prob -2.44201
+wandb: final_avg_online_accuracy 0.14376
+wandb:                     gamma nan
+wandb: 
+wandb:  View run non_stationary-online_sgd-accsel-seed1 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/mh36xein
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261117_215019-mh36xein\logs
+wandb: updating run metadata
+wandb: updating run metadata
+wandb: setting up run w3wllfbh
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261117_215037-w3wllfbh
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run non_stationary-kf_fixed_gamma-accsel-seed2
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w3wllfbh
+wandb: updating run metadata
+wandb: uploading wandb-summary.json; uploading config.yaml
+wandb: setting up run cvllkk2s
+wandb: uploading config.yaml; uploading wandb-summary.json
+wandb: 
+wandb: Run summary:
+wandb:              avg_log_prob -4.18106
+wandb:       avg_online_accuracy 0.0948
+wandb:                 data_seen 50000
+wandb:        final_avg_log_prob -4.18106
+wandb: final_avg_online_accuracy 0.0948
+wandb:                     gamma 0.999
+wandb: 
+wandb:  View run stationary-kf_fixed_gamma-accsel-seed1 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/yc9wnz5j
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261117_214811-yc9wnz5j\logs
+wandb: uploading history steps 97-99, summary
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261117_215037-cvllkk2s
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run non_stationary-kf_learned-accsel-seed2
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/cvllkk2s
+wandb: uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run summary:
+wandb:              avg_log_prob -4.19363
+wandb:       avg_online_accuracy 0.09322
+wandb:                 data_seen 50000
+wandb:        final_avg_log_prob -4.19363
+wandb: final_avg_online_accuracy 0.09322
+wandb:                     gamma 0.999
+wandb: 
+wandb:  View run stationary-kf_fixed_gamma-accsel-seed0 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/yf17qjcc
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261117_214810-yf17qjcc\logs
+wandb: 
+wandb: Run summary:
+wandb:              avg_log_prob -3.91857
+wandb:       avg_online_accuracy 0.14402
+wandb:                 data_seen 50000
+wandb:        final_avg_log_prob -3.91857
+wandb: final_avg_online_accuracy 0.14402
+wandb:                     gamma 1
+wandb: 
+wandb:  View run stationary-kf_stationary-accsel-seed0 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/ahg3btq8
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261117_214811-ahg3btq8\logs
+wandb: setting up run 6vwxd7af
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261117_215039-6vwxd7af
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run non_stationary-online_sgd-accsel-seed2
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/6vwxd7af
+wandb: updating run metadata
+wandb: uploading wandb-summary.json; uploading config.yaml
+wandb: uploading history steps 0-99, summary
+wandb: 
+wandb: Run summary:
+wandb:              avg_log_prob -2.43637
+wandb:       avg_online_accuracy 0.15062
+wandb:                 data_seen 50000
+wandb:        final_avg_log_prob -2.43637
+wandb: final_avg_online_accuracy 0.15062
+wandb:                     gamma nan
+wandb: 
+wandb:  View run non_stationary-online_sgd-accsel-seed2 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/6vwxd7af
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261117_215039-6vwxd7af\logs
+wandb: updating run metadata
+wandb: uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run summary:
+wandb:              avg_log_prob -4.38884
+wandb:       avg_online_accuracy 0.3911
+wandb:                 data_seen 50000
+wandb:        final_avg_log_prob -4.38884
+wandb: final_avg_online_accuracy 0.3911
+wandb:                     gamma 1
+wandb: 
+wandb:  View run non_stationary-kf_learned-accsel-seed0 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/j2mlt24t
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261117_214837-j2mlt24t\logs
+wandb: updating run metadata
+wandb: uploading wandb-summary.json; uploading config.yaml
+wandb: uploading history steps 76-99, summary
+wandb: 
+wandb: Run summary:
+wandb:              avg_log_prob -4.53694
+wandb:       avg_online_accuracy 0.12664
+wandb:                 data_seen 50000
+wandb:        final_avg_log_prob -4.53694
+wandb: final_avg_online_accuracy 0.12664
+wandb:                     gamma 1
+wandb: 
+wandb:  View run non_stationary-kf_stationary-accsel-seed1 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/7wkwtt7c
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261117_214956-7wkwtt7c\logs
+wandb: updating run metadata
+wandb: uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run summary:
+wandb:              avg_log_prob -2.79003
+wandb:       avg_online_accuracy 0.30714
+wandb:                 data_seen 50000
+wandb:        final_avg_log_prob -2.79003
+wandb: final_avg_online_accuracy 0.30714
+wandb:                     gamma 0.999
+wandb: 
+wandb:  View run non_stationary-kf_fixed_gamma-accsel-seed0 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/a4k8s1cg
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261117_214837-a4k8s1cg\logs
+wandb: updating run metadata
+wandb: uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run summary:
+wandb:              avg_log_prob -4.53903
+wandb:       avg_online_accuracy 0.1239
+wandb:                 data_seen 50000
+wandb:        final_avg_log_prob -4.53903
+wandb: final_avg_online_accuracy 0.1239
+wandb:                     gamma 1
+wandb: 
+wandb:  View run non_stationary-kf_stationary-accsel-seed2 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/cvzfn9ui
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261117_215034-cvzfn9ui\logs
+wandb: updating run metadata
+wandb: updating run metadata
+wandb: uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run summary:
+wandb:              avg_log_prob -4.3991
+wandb:       avg_online_accuracy 0.3816
+wandb:                 data_seen 50000
+wandb:        final_avg_log_prob -4.3991
+wandb: final_avg_online_accuracy 0.3816
+wandb:                     gamma 1
+wandb: 
+wandb:  View run non_stationary-kf_learned-accsel-seed1 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/28rvqt75
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261117_215013-28rvqt75\logs
+wandb: uploading history steps 77-99, summary
+wandb: uploading wandb-summary.json; uploading config.yaml
+wandb: uploading data
+wandb: 
+wandb: Run summary:
+wandb:              avg_log_prob -2.81739
+wandb:       avg_online_accuracy 0.29342
+wandb:                 data_seen 50000
+wandb:        final_avg_log_prob -2.81739
+wandb: final_avg_online_accuracy 0.29342
+wandb:                     gamma 0.999
+wandb: 
+wandb:  View run non_stationary-kf_fixed_gamma-accsel-seed1 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/baz476lu
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261117_215004-baz476lu\logs
+wandb: updating run metadata
+wandb: uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run summary:
+wandb:              avg_log_prob -4.39651
+wandb:       avg_online_accuracy 0.37644
+wandb:                 data_seen 50000
+wandb:        final_avg_log_prob -4.39651
+wandb: final_avg_online_accuracy 0.37644
+wandb:                     gamma 1
+wandb: 
+wandb:  View run non_stationary-kf_learned-accsel-seed2 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/cvllkk2s
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261117_215037-cvllkk2s\logs
+wandb: updating run metadata
+wandb: uploading wandb-summary.json; uploading config.yaml
+wandb: uploading history steps 87-99, summary
+wandb: 
+wandb: Run summary:
+wandb:              avg_log_prob -2.84068
+wandb:       avg_online_accuracy 0.2907
+wandb:                 data_seen 50000
+wandb:        final_avg_log_prob -2.84068
+wandb: final_avg_online_accuracy 0.2907
+wandb:                     gamma 0.999
+wandb: 
+wandb:  View run non_stationary-kf_fixed_gamma-accsel-seed2 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w3wllfbh
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261117_215037-w3wllfbh\logs
+['stationary', 'kf_stationary-accsel', 0, 0.14402, -3.918565650394116, 'https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/ahg3btq8']
+['stationary', 'kf_fixed_gamma-accsel', 0, 0.09322, -4.1936260525781135, 'https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/yf17qjcc']
+['stationary', 'kf_learned-accsel', 0, 0.12846, -4.576727220516228, 'https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/2nqfqn2u']
+['stationary', 'online_sgd-accsel', 0, 0.05524, -4.36350979234762, 'https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/kz2ap9q5']
+['stationary', 'kf_stationary-accsel', 1, 0.14462, -3.924144067838307, 'https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/p038mgku']
+['stationary', 'kf_fixed_gamma-accsel', 1, 0.0948, -4.1810627077229086, 'https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/yc9wnz5j']
+['stationary', 'kf_learned-accsel', 1, 0.12914, -4.578327514307921, 'https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/6jokcjhf']
+['stationary', 'online_sgd-accsel', 1, 0.05132, -4.3523304988416776, 'https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/91xjj5eu']
+['stationary', 'kf_stationary-accsel', 2, 0.14288, -3.9355706036030385, 'https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/du3ahnvu']
+['stationary', 'kf_fixed_gamma-accsel', 2, 0.0904, -4.212444942439361, 'https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/gfd3hu58']
+['stationary', 'kf_learned-accsel', 2, 0.12222, -4.578873406301107, 'https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/e43dvuzk']
+['stationary', 'online_sgd-accsel', 2, 0.04898, -4.391585276758014, 'https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/dh1xe1t1']
+['non_stationary', 'kf_stationary-accsel', 0, 0.12706, -4.536265396412839, 'https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/izervqcd']
+['non_stationary', 'kf_fixed_gamma-accsel', 0, 0.30714, -2.790026457539178, 'https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/a4k8s1cg']
+['non_stationary', 'kf_learned-accsel', 0, 0.3911, -4.3888431510509145, 'https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/j2mlt24t']
+['non_stationary', 'online_sgd-accsel', 0, 0.15314, -2.4262319798958054, 'https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/9gni6p88']
+['non_stationary', 'kf_stationary-accsel', 1, 0.12664, -4.536936267641826, 'https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/7wkwtt7c']
+['non_stationary', 'kf_fixed_gamma-accsel', 1, 0.29342, -2.8173861472502035, 'https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/baz476lu']
+['non_stationary', 'kf_learned-accsel', 1, 0.3816, -4.399097325466066, 'https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/28rvqt75']
+['non_stationary', 'online_sgd-accsel', 1, 0.14376, -2.4420066891439776, 'https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/mh36xein']
+['non_stationary', 'kf_stationary-accsel', 2, 0.1239, -4.539025976135184, 'https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/cvzfn9ui']
+['non_stationary', 'kf_fixed_gamma-accsel', 2, 0.2907, -2.8406793583603163, 'https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w3wllfbh']
+['non_stationary', 'kf_learned-accsel', 2, 0.37644, -4.396509609975441, 'https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/cvllkk2s']
+['non_stationary', 'online_sgd-accsel', 2, 0.15062, -2.4363745030010464, 'https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/6vwxd7af']

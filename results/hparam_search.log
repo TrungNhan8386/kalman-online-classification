@@ -1,0 +1,203 @@
+stationary      kf_stationary      {'s2_w': 0.1, 's2': 0.01, 'lr_alpha': 0.0} logp=-4.5754 acc=0.1424
+stationary      kf_stationary      {'s2_w': 0.1, 's2': 0.01, 'lr_alpha': 0.01} logp=-3.8943 acc=0.1418
+stationary      kf_stationary      {'s2_w': 0.1, 's2': 0.1, 'lr_alpha': 0.0} logp=-4.5849 acc=0.1240
+stationary      kf_stationary      {'s2_w': 0.1, 's2': 0.1, 'lr_alpha': 0.01} logp=-3.9826 acc=0.1231
+stationary      kf_stationary      {'s2_w': 1.0, 's2': 0.01, 'lr_alpha': 0.0} logp=-4.5700 acc=0.1439
+stationary      kf_stationary      {'s2_w': 1.0, 's2': 0.01, 'lr_alpha': 0.01} logp=-3.8989 acc=0.1437
+stationary      kf_stationary      {'s2_w': 1.0, 's2': 0.1, 'lr_alpha': 0.0} logp=-4.5754 acc=0.1405
+stationary      kf_stationary      {'s2_w': 1.0, 's2': 0.1, 'lr_alpha': 0.01} logp=-3.9190 acc=0.1374
+stationary      kf_stationary      {'s2_w': 10.0, 's2': 0.01, 'lr_alpha': 0.0} logp=-4.5679 acc=0.1435
+stationary      kf_stationary      {'s2_w': 10.0, 's2': 0.01, 'lr_alpha': 0.01} logp=-3.9186 acc=0.1440
+stationary      kf_stationary      {'s2_w': 10.0, 's2': 0.1, 'lr_alpha': 0.0} logp=-4.5701 acc=0.1417
+stationary      kf_stationary      {'s2_w': 10.0, 's2': 0.1, 'lr_alpha': 0.01} logp=-3.9334 acc=0.1406
+stationary      kf_stationary      {'s2_w': 100.0, 's2': 0.01, 'lr_alpha': 0.0} logp=-4.5672 acc=0.1427
+stationary      kf_stationary      {'s2_w': 100.0, 's2': 0.01, 'lr_alpha': 0.01} logp=-3.9366 acc=0.1419
+stationary      kf_stationary      {'s2_w': 100.0, 's2': 0.1, 'lr_alpha': 0.0} logp=-4.5681 acc=0.1409
+stationary      kf_stationary      {'s2_w': 100.0, 's2': 0.1, 'lr_alpha': 0.01} logp=-3.9552 acc=0.1396
+stationary      kf_fixed_gamma     {'s2_w': 0.1, 's2': 0.01, 'lr_alpha': 0.0} logp=-4.5815 acc=0.0931
+stationary      kf_fixed_gamma     {'s2_w': 0.1, 's2': 0.01, 'lr_alpha': 0.01} logp=-4.1936 acc=0.0932
+stationary      kf_fixed_gamma     {'s2_w': 0.1, 's2': 0.1, 'lr_alpha': 0.0} logp=-4.5913 acc=0.0858
+stationary      kf_fixed_gamma     {'s2_w': 0.1, 's2': 0.1, 'lr_alpha': 0.01} logp=-4.3118 acc=0.0799
+stationary      kf_fixed_gamma     {'s2_w': 1.0, 's2': 0.01, 'lr_alpha': 0.0} logp=-4.5744 acc=0.0695
+stationary      kf_fixed_gamma     {'s2_w': 1.0, 's2': 0.01, 'lr_alpha': 0.01} logp=-4.3521 acc=0.0692
+stationary      kf_fixed_gamma     {'s2_w': 1.0, 's2': 0.1, 'lr_alpha': 0.0} logp=-4.5815 acc=0.0876
+stationary      kf_fixed_gamma     {'s2_w': 1.0, 's2': 0.1, 'lr_alpha': 0.01} logp=-4.3546 acc=0.0796
+stationary      kf_fixed_gamma     {'s2_w': 10.0, 's2': 0.01, 'lr_alpha': 0.0} logp=-4.5722 acc=0.0378
+stationary      kf_fixed_gamma     {'s2_w': 10.0, 's2': 0.01, 'lr_alpha': 0.01} logp=-4.4997 acc=0.0376
+stationary      kf_fixed_gamma     {'s2_w': 10.0, 's2': 0.1, 'lr_alpha': 0.0} logp=-4.5746 acc=0.0636
+stationary      kf_fixed_gamma     {'s2_w': 10.0, 's2': 0.1, 'lr_alpha': 0.01} logp=-4.4694 acc=0.0558
+stationary      kf_fixed_gamma     {'s2_w': 100.0, 's2': 0.01, 'lr_alpha': 0.0} logp=-4.5765 acc=0.0225
+stationary      kf_fixed_gamma     {'s2_w': 100.0, 's2': 0.01, 'lr_alpha': 0.01} logp=-4.5695 acc=0.0219
+stationary      kf_fixed_gamma     {'s2_w': 100.0, 's2': 0.1, 'lr_alpha': 0.0} logp=-4.5740 acc=0.0350
+stationary      kf_fixed_gamma     {'s2_w': 100.0, 's2': 0.1, 'lr_alpha': 0.01} logp=-4.5558 acc=0.0324
+stationary      kf_learned         {'s2_w': 0.1, 's2': 0.01, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.1} logp=-4.5874 acc=0.0544
+stationary      kf_learned         {'s2_w': 0.1, 's2': 0.01, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.01} logp=-4.5800 acc=0.1035
+stationary      kf_learned         {'s2_w': 0.1, 's2': 0.01, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.001} logp=-4.5767 acc=0.1285
+stationary      kf_learned         {'s2_w': 0.1, 's2': 0.01, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.1} logp=-4.5874 acc=0.0179
+stationary      kf_learned         {'s2_w': 0.1, 's2': 0.01, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.01} logp=-4.5432 acc=0.0288
+stationary      kf_learned         {'s2_w': 0.1, 's2': 0.01, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.001} logp=-4.4244 acc=0.0510
+stationary      kf_learned         {'s2_w': 0.1, 's2': 0.1, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.1} logp=-4.5960 acc=0.0521
+stationary      kf_learned         {'s2_w': 0.1, 's2': 0.1, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.01} logp=-4.5887 acc=0.1030
+stationary      kf_learned         {'s2_w': 0.1, 's2': 0.1, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.001} logp=-4.5858 acc=0.1180
+stationary      kf_learned         {'s2_w': 0.1, 's2': 0.1, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.1} logp=-4.5937 acc=0.0229
+stationary      kf_learned         {'s2_w': 0.1, 's2': 0.1, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.01} logp=-4.5399 acc=0.0381
+stationary      kf_learned         {'s2_w': 0.1, 's2': 0.1, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.001} logp=-4.3163 acc=0.0810
+stationary      kf_learned         {'s2_w': 1.0, 's2': 0.01, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.1} logp=-4.5900 acc=0.0153
+stationary      kf_learned         {'s2_w': 1.0, 's2': 0.01, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.01} logp=-4.5804 acc=0.0353
+stationary      kf_learned         {'s2_w': 1.0, 's2': 0.01, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.001} logp=-4.5745 acc=0.0708
+stationary      kf_learned         {'s2_w': 1.0, 's2': 0.01, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.1} logp=-4.5965 acc=0.0134
+stationary      kf_learned         {'s2_w': 1.0, 's2': 0.01, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.01} logp=-4.5698 acc=0.0197
+stationary      kf_learned         {'s2_w': 1.0, 's2': 0.01, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.001} logp=-4.5078 acc=0.0349
+stationary      kf_learned         {'s2_w': 1.0, 's2': 0.1, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.1} logp=-4.5954 acc=0.0212
+stationary      kf_learned         {'s2_w': 1.0, 's2': 0.1, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.01} logp=-4.5867 acc=0.0559
+stationary      kf_learned         {'s2_w': 1.0, 's2': 0.1, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.001} logp=-4.5800 acc=0.0986
+stationary      kf_learned         {'s2_w': 1.0, 's2': 0.1, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.1} logp=-4.5948 acc=0.0170
+stationary      kf_learned         {'s2_w': 1.0, 's2': 0.1, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.01} logp=-4.5588 acc=0.0320
+stationary      kf_learned         {'s2_w': 1.0, 's2': 0.1, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.001} logp=-4.4380 acc=0.0626
+stationary      kf_learned         {'s2_w': 10.0, 's2': 0.01, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.1} logp=-4.6026 acc=0.0123
+stationary      kf_learned         {'s2_w': 10.0, 's2': 0.01, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.01} logp=-4.5874 acc=0.0158
+stationary      kf_learned         {'s2_w': 10.0, 's2': 0.01, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.001} logp=-4.5774 acc=0.0234
+stationary      kf_learned         {'s2_w': 10.0, 's2': 0.01, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.1} logp=-4.6010 acc=0.0123
+stationary      kf_learned         {'s2_w': 10.0, 's2': 0.01, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.01} logp=-4.5904 acc=0.0161
+stationary      kf_learned         {'s2_w': 10.0, 's2': 0.01, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.001} logp=-4.5693 acc=0.0217
+stationary      kf_learned         {'s2_w': 10.0, 's2': 0.1, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.1} logp=-4.6020 acc=0.0128
+stationary      kf_learned         {'s2_w': 10.0, 's2': 0.1, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.01} logp=-4.5873 acc=0.0217
+stationary      kf_learned         {'s2_w': 10.0, 's2': 0.1, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.001} logp=-4.5785 acc=0.0452
+stationary      kf_learned         {'s2_w': 10.0, 's2': 0.1, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.1} logp=-4.6012 acc=0.0129
+stationary      kf_learned         {'s2_w': 10.0, 's2': 0.1, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.01} logp=-4.5876 acc=0.0212wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from C:\Users\HP\_netrc.
+wandb: Currently logged in as: nhan-ng (nhan-ng-hcmus) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run j1vhtapx
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261117_214141-j1vhtapx
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run hparam-search-stationary
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/j1vhtapx
+wandb: updating run metadata; uploading artifact run-j1vhtapx-search
+wandb: uploading artifact run-j1vhtapx-search
+wandb: uploading history steps 0-0, summary
+wandb:  View run hparam-search-stationary at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/j1vhtapx
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 1 media file(s), 2 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261117_214141-j1vhtapx\logs
+
+stationary      kf_learned         {'s2_w': 10.0, 's2': 0.1, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.001} logp=-4.5479 acc=0.0364
+stationary      kf_learned         {'s2_w': 100.0, 's2': 0.01, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.1} logp=-4.7917 acc=0.0122
+stationary      kf_learned         {'s2_w': 100.0, 's2': 0.01, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.01} logp=-4.6333 acc=0.0158
+stationary      kf_learned         {'s2_w': 100.0, 's2': 0.01, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.001} logp=-4.5930 acc=0.0187
+stationary      kf_learned         {'s2_w': 100.0, 's2': 0.01, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.1} logp=-4.6064 acc=0.0132
+stationary      kf_learned         {'s2_w': 100.0, 's2': 0.01, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.01} logp=-4.6019 acc=0.0162
+stationary      kf_learned         {'s2_w': 100.0, 's2': 0.01, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.001} logp=-4.5938 acc=0.0198
+stationary      kf_learned         {'s2_w': 100.0, 's2': 0.1, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.1} logp=-4.7872 acc=0.0119
+stationary      kf_learned         {'s2_w': 100.0, 's2': 0.1, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.01} logp=-4.6316 acc=0.0161
+stationary      kf_learned         {'s2_w': 100.0, 's2': 0.1, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.001} logp=-4.5891 acc=0.0223
+stationary      kf_learned         {'s2_w': 100.0, 's2': 0.1, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.1} logp=-4.6065 acc=0.0129
+stationary      kf_learned         {'s2_w': 100.0, 's2': 0.1, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.01} logp=-4.6018 acc=0.0161
+stationary      kf_learned         {'s2_w': 100.0, 's2': 0.1, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.001} logp=-4.5921 acc=0.0219
+stationary      online_sgd         {'lr': 1.0} logp=-4.5677 acc=0.0229
+stationary      online_sgd         {'lr': 5.0} logp=-4.4780 acc=0.0384
+stationary      online_sgd         {'lr': 10.0} logp=-4.4160 acc=0.0459
+stationary      online_sgd         {'lr': 20.0} logp=-4.3568 acc=0.0525
+stationary      online_sgd         {'lr': 50.0} logp=-4.3635 acc=0.0552
+non_stationary  kf_stationary      {'s2_w': 0.1, 's2': 0.01, 'lr_alpha': 0.0} logp=-4.5501 acc=0.1192
+non_stationary  kf_stationary      {'s2_w': 0.1, 's2': 0.01, 'lr_alpha': 0.01} logp=-3.8897 acc=0.1189
+non_stationary  kf_stationary      {'s2_w': 0.1, 's2': 0.1, 'lr_alpha': 0.0} logp=-4.5657 acc=0.0978
+non_stationary  kf_stationary      {'s2_w': 0.1, 's2': 0.1, 'lr_alpha': 0.01} logp=-3.9449 acc=0.0972
+non_stationary  kf_stationary      {'s2_w': 1.0, 's2': 0.01, 'lr_alpha': 0.0} logp=-4.5404 acc=0.1257
+non_stationary  kf_stationary      {'s2_w': 1.0, 's2': 0.01, 'lr_alpha': 0.01} logp=-3.8846 acc=0.1259
+non_stationary  kf_stationary      {'s2_w': 1.0, 's2': 0.1, 'lr_alpha': 0.0} logp=-4.5501 acc=0.1194
+non_stationary  kf_stationary      {'s2_w': 1.0, 's2': 0.1, 'lr_alpha': 0.01} logp=-3.8775 acc=0.1192
+non_stationary  kf_stationary      {'s2_w': 10.0, 's2': 0.01, 'lr_alpha': 0.0} logp=-4.5363 acc=0.1271
+non_stationary  kf_stationary      {'s2_w': 10.0, 's2': 0.01, 'lr_alpha': 0.01} logp=-3.9016 acc=0.1267
+non_stationary  kf_stationary      {'s2_w': 10.0, 's2': 0.1, 'lr_alpha': 0.0} logp=-4.5405 acc=0.1253
+non_stationary  kf_stationary      {'s2_w': 10.0, 's2': 0.1, 'lr_alpha': 0.01} logp=-3.8750 acc=0.1256
+non_stationary  kf_stationary      {'s2_w': 100.0, 's2': 0.01, 'lr_alpha': 0.0} logp=-4.5349 acc=0.1256
+non_stationary  kf_stationary      {'s2_w': 100.0, 's2': 0.01, 'lr_alpha': 0.01} logp=-3.9192 acc=0.1256
+non_stationary  kf_stationary      {'s2_w': 100.0, 's2': 0.1, 'lr_alpha': 0.0} logp=-4.5365 acc=0.1267
+non_stationary  kf_stationary      {'s2_w': 100.0, 's2': 0.1, 'lr_alpha': 0.01} logp=-3.8972 acc=0.1261
+non_stationary  kf_fixed_gamma     {'s2_w': 0.1, 's2': 0.01, 'lr_alpha': 0.0} logp=-4.4123 acc=0.3059
+non_stationary  kf_fixed_gamma     {'s2_w': 0.1, 's2': 0.01, 'lr_alpha': 0.01} logp=-2.7900 acc=0.3071
+non_stationary  kf_fixed_gamma     {'s2_w': 0.1, 's2': 0.1, 'lr_alpha': 0.0} logp=-4.4696 acc=0.2663
+non_stationary  kf_fixed_gamma     {'s2_w': 0.1, 's2': 0.1, 'lr_alpha': 0.01} logp=-2.6579 acc=0.2658
+non_stationary  kf_fixed_gamma     {'s2_w': 1.0, 's2': 0.01, 'lr_alpha': 0.0} logp=-4.3652 acc=0.2817
+non_stationary  kf_fixed_gamma     {'s2_w': 1.0, 's2': 0.01, 'lr_alpha': 0.01} logp=-3.1413 acc=0.2810
+non_stationary  kf_fixed_gamma     {'s2_w': 1.0, 's2': 0.1, 'lr_alpha': 0.0} logp=-4.4127 acc=0.3034
+non_stationary  kf_fixed_gamma     {'s2_w': 1.0, 's2': 0.1, 'lr_alpha': 0.01} logp=-3.0263 acc=0.3006
+non_stationary  kf_fixed_gamma     {'s2_w': 10.0, 's2': 0.01, 'lr_alpha': 0.0} logp=-4.3444 acc=0.2475
+non_stationary  kf_fixed_gamma     {'s2_w': 10.0, 's2': 0.01, 'lr_alpha': 0.01} logp=-3.6054 acc=0.2454
+non_stationary  kf_fixed_gamma     {'s2_w': 10.0, 's2': 0.1, 'lr_alpha': 0.0} logp=-4.3672 acc=0.2781
+non_stationary  kf_fixed_gamma     {'s2_w': 10.0, 's2': 0.1, 'lr_alpha': 0.01} logp=-3.6668 acc=0.2678
+non_stationary  kf_fixed_gamma     {'s2_w': 100.0, 's2': 0.01, 'lr_alpha': 0.0} logp=-4.3576 acc=0.2082
+non_stationary  kf_fixed_gamma     {'s2_w': 100.0, 's2': 0.01, 'lr_alpha': 0.01} logp=-4.2315 acc=0.1603
+non_stationary  kf_fixed_gamma     {'s2_w': 100.0, 's2': 0.1, 'lr_alpha': 0.0} logp=-4.3643 acc=0.2000
+non_stationary  kf_fixed_gamma     {'s2_w': 100.0, 's2': 0.1, 'lr_alpha': 0.01} logp=-4.2551 acc=0.1475
+non_stationary  kf_learned         {'s2_w': 0.1, 's2': 0.01, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.1} logp=-4.4413 acc=0.2170
+non_stationary  kf_learned         {'s2_w': 0.1, 's2': 0.01, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.01} logp=-4.3981 acc=0.3480
+non_stationary  kf_learned         {'s2_w': 0.1, 's2': 0.01, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.001} logp=-4.3888 acc=0.3911
+non_stationary  kf_learned         {'s2_w': 0.1, 's2': 0.01, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.1} logp=-4.3952 acc=0.1032
+non_stationary  kf_learned         {'s2_w': 0.1, 's2': 0.01, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.01} logp=-4.3684 acc=0.1047
+non_stationary  kf_learned         {'s2_w': 0.1, 's2': 0.01, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.001} logp=-4.2528 acc=0.1040
+non_stationary  kf_learned         {'s2_w': 0.1, 's2': 0.1, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.1} logp=-4.4779 acc=0.2306
+non_stationary  kf_learned         {'s2_w': 0.1, 's2': 0.1, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.01} logp=-4.4520 acc=0.3296
+non_stationary  kf_learned         {'s2_w': 0.1, 's2': 0.1, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.001} logp=-4.4518 acc=0.3480
+non_stationary  kf_learned         {'s2_w': 0.1, 's2': 0.1, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.1} logp=-4.1267 acc=0.1073
+non_stationary  kf_learned         {'s2_w': 0.1, 's2': 0.1, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.01} logp=-3.6302 acc=0.1356
+non_stationary  kf_learned         {'s2_w': 0.1, 's2': 0.1, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.001} logp=-2.9539 acc=0.2133
+non_stationary  kf_learned         {'s2_w': 1.0, 's2': 0.01, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.1} logp=-4.4831 acc=0.1138
+non_stationary  kf_learned         {'s2_w': 1.0, 's2': 0.01, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.01} logp=-4.4129 acc=0.1837
+non_stationary  kf_learned         {'s2_w': 1.0, 's2': 0.01, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.001} logp=-4.3627 acc=0.2914
+non_stationary  kf_learned         {'s2_w': 1.0, 's2': 0.01, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.1} logp=-4.4221 acc=0.1076
+non_stationary  kf_learned         {'s2_w': 1.0, 's2': 0.01, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.01} logp=-4.2368 acc=0.1194
+non_stationary  kf_learned         {'s2_w': 1.0, 's2': 0.01, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.001} logp=-4.0016 acc=0.1436
+non_stationary  kf_learned         {'s2_w': 1.0, 's2': 0.1, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.1} logp=-4.4946 acc=0.1179wandb: setting up run jrem6thx
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261117_214149-jrem6thx
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run hparam-search-non_stationary
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/jrem6thx
+wandb: updating run metadata; uploading data; uploading artifact run-jrem6thx-search
+wandb: updating run metadata; uploading artifact run-jrem6thx-search
+wandb: uploading artifact run-jrem6thx-search
+wandb: uploading config.yaml; uploading wandb-metadata.json; uploading requirements.txt; uploading media\table\search_0_ce16bd174bd3b9a92da9.table.json; uploading wandb-summary.json
+wandb: uploading history steps 0-0, summary
+wandb:  View run hparam-search-non_stationary at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/jrem6thx
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 1 media file(s), 2 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261117_214149-jrem6thx\logs
+
+non_stationary  kf_learned         {'s2_w': 1.0, 's2': 0.1, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.01} logp=-4.4448 acc=0.2109
+non_stationary  kf_learned         {'s2_w': 1.0, 's2': 0.1, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.001} logp=-4.4018 acc=0.3370
+non_stationary  kf_learned         {'s2_w': 1.0, 's2': 0.1, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.1} logp=-4.4143 acc=0.1048
+non_stationary  kf_learned         {'s2_w': 1.0, 's2': 0.1, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.01} logp=-4.1239 acc=0.1297
+non_stationary  kf_learned         {'s2_w': 1.0, 's2': 0.1, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.001} logp=-3.4553 acc=0.2256
+non_stationary  kf_learned         {'s2_w': 10.0, 's2': 0.01, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.1} logp=-4.5661 acc=0.0696
+non_stationary  kf_learned         {'s2_w': 10.0, 's2': 0.01, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.01} logp=-4.4629 acc=0.1264
+non_stationary  kf_learned         {'s2_w': 10.0, 's2': 0.01, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.001} logp=-4.3880 acc=0.1957
+non_stationary  kf_learned         {'s2_w': 10.0, 's2': 0.01, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.1} logp=-4.5531 acc=0.0762
+non_stationary  kf_learned         {'s2_w': 10.0, 's2': 0.01, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.01} logp=-4.4227 acc=0.1148
+non_stationary  kf_learned         {'s2_w': 10.0, 's2': 0.01, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.001} logp=-4.0932 acc=0.1788
+non_stationary  kf_learned         {'s2_w': 10.0, 's2': 0.1, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.1} logp=-4.5669 acc=0.0674
+non_stationary  kf_learned         {'s2_w': 10.0, 's2': 0.1, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.01} logp=-4.4703 acc=0.1248
+non_stationary  kf_learned         {'s2_w': 10.0, 's2': 0.1, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.001} logp=-4.4016 acc=0.2112
+non_stationary  kf_learned         {'s2_w': 10.0, 's2': 0.1, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.1} logp=-4.5544 acc=0.0743
+non_stationary  kf_learned         {'s2_w': 10.0, 's2': 0.1, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.01} logp=-4.4331 acc=0.1102
+non_stationary  kf_learned         {'s2_w': 10.0, 's2': 0.1, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.001} logp=-4.0224 acc=0.1986
+non_stationary  kf_learned         {'s2_w': 100.0, 's2': 0.01, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.1} logp=-5.9617 acc=0.0166
+non_stationary  kf_learned         {'s2_w': 100.0, 's2': 0.01, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.01} logp=-4.7970 acc=0.0360
+non_stationary  kf_learned         {'s2_w': 100.0, 's2': 0.01, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.001} logp=-4.4770 acc=0.0943
+non_stationary  kf_learned         {'s2_w': 100.0, 's2': 0.01, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.1} logp=-4.5980 acc=0.0286
+non_stationary  kf_learned         {'s2_w': 100.0, 's2': 0.01, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.01} logp=-4.5703 acc=0.0536
+non_stationary  kf_learned         {'s2_w': 100.0, 's2': 0.01, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.001} logp=-4.4754 acc=0.0963
+non_stationary  kf_learned         {'s2_w': 100.0, 's2': 0.1, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.1} logp=-5.9036 acc=0.0164
+non_stationary  kf_learned         {'s2_w': 100.0, 's2': 0.1, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.01} logp=-4.7960 acc=0.0350
+non_stationary  kf_learned         {'s2_w': 100.0, 's2': 0.1, 'lr_alpha': 0.0, 'gamma_init': 0.999, 'lr_gamma': 0.001} logp=-4.4806 acc=0.0892
+non_stationary  kf_learned         {'s2_w': 100.0, 's2': 0.1, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.1} logp=-4.5980 acc=0.0280
+non_stationary  kf_learned         {'s2_w': 100.0, 's2': 0.1, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.01} logp=-4.5707 acc=0.0524
+non_stationary  kf_learned         {'s2_w': 100.0, 's2': 0.1, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.001} logp=-4.4786 acc=0.0921
+non_stationary  online_sgd         {'lr': 1.0} logp=-2.5793 acc=0.1367
+non_stationary  online_sgd         {'lr': 5.0} logp=-2.4262 acc=0.1531
+non_stationary  online_sgd         {'lr': 10.0} logp=-3.0979 acc=0.1472
+non_stationary  online_sgd         {'lr': 20.0} logp=-7.0143 acc=0.1374
+non_stationary  online_sgd         {'lr': 50.0} logp=-16.4196 acc=0.1302
+best: {'stationary': {'kf_stationary': {'s2_w': 0.1, 's2': 0.01, 'lr_alpha': 0.01}, 'kf_fixed_gamma': {'s2_w': 0.1, 's2': 0.01, 'lr_alpha': 0.01}, 'kf_learned': {'s2_w': 0.1, 's2': 0.1, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.001}, 'online_sgd': {'lr': 20.0}}, 'non_stationary': {'kf_stationary': {'s2_w': 10.0, 's2': 0.1, 'lr_alpha': 0.01}, 'kf_fixed_gamma': {'s2_w': 0.1, 's2': 0.1, 'lr_alpha': 0.01}, 'kf_learned': {'s2_w': 0.1, 's2': 0.1, 'lr_alpha': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.001}, 'online_sgd': {'lr': 5.0}}}

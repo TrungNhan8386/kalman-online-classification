@@ -1,0 +1,98 @@
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from C:\Users\HP\_netrc.
+wandb: Currently logged in as: nhan-ng (nhan-ng-hcmus) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run aqehudjb
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261117_205812-aqehudjb
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run hparam-search-stationary
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/aqehudjb
+wandb: updating run metadata; uploading artifact run-aqehudjb-search
+wandb: uploading artifact run-aqehudjb-search
+wandb: uploading artifact run-aqehudjb-search; uploading media\table\search_0_eef8d4875a7131f493a5.table.json; uploading wandb-summary.json; uploading config.yaml; uploading wandb-metadata.json (+ 1 more)
+wandb: uploading media\table\search_0_eef8d4875a7131f493a5.table.json; uploading wandb-summary.json; uploading config.yaml; uploading wandb-metadata.json
+wandb:  View run hparam-search-stationary at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/aqehudjb
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 1 media file(s), 2 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261117_205812-aqehudjb\logs
+wandb: setting up run joaxqeyy
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261117_210428-joaxqeyy
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run hparam-search-non_stationary
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/joaxqeyy
+wandb: updating run metadata; uploading data; uploading artifact run-joaxqeyy-search
+wandb: uploading artifact run-joaxqeyy-search
+wandb: uploading config.yaml; uploading wandb-metadata.json; uploading requirements.txt; uploading media\table\search_0_7540d1cf15d4991511bc.table.json
+wandb:  View run hparam-search-non_stationary at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/joaxqeyy
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 1 media file(s), 2 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261117_210428-joaxqeyy\logs
+stationary      kf_stationary   {'s2_w': 0.1, 's2': 0.01} logp=-4.5754 acc=0.1424
+stationary      kf_stationary   {'s2_w': 0.1, 's2': 0.1} logp=-4.5849 acc=0.1240
+stationary      kf_stationary   {'s2_w': 0.1, 's2': 1.0} logp=-4.5955 acc=0.0855
+stationary      kf_stationary   {'s2_w': 1.0, 's2': 0.01} logp=-4.5700 acc=0.1439
+stationary      kf_stationary   {'s2_w': 1.0, 's2': 0.1} logp=-4.5754 acc=0.1405
+stationary      kf_stationary   {'s2_w': 1.0, 's2': 1.0} logp=-4.5849 acc=0.1121
+stationary      kf_stationary   {'s2_w': 10.0, 's2': 0.01} logp=-4.5679 acc=0.1435
+stationary      kf_stationary   {'s2_w': 10.0, 's2': 0.1} logp=-4.5701 acc=0.1417
+stationary      kf_stationary   {'s2_w': 10.0, 's2': 1.0} logp=-4.5755 acc=0.1255
+stationary      kf_stationary   {'s2_w': 100.0, 's2': 0.01} logp=-4.5672 acc=0.1427
+stationary      kf_stationary   {'s2_w': 100.0, 's2': 0.1} logp=-4.5681 acc=0.1409
+stationary      kf_stationary   {'s2_w': 100.0, 's2': 1.0} logp=-4.5705 acc=0.1262
+stationary      kf_learned      {'s2_w': 100.0, 's2': 0.01, 'gamma_init': 0.9, 'lr_gamma': 0.5} logp=-5.1427 acc=0.0098
+stationary      kf_learned      {'s2_w': 100.0, 's2': 0.01, 'gamma_init': 0.9, 'lr_gamma': 0.1} logp=-4.7917 acc=0.0122
+stationary      kf_learned      {'s2_w': 100.0, 's2': 0.01, 'gamma_init': 0.9, 'lr_gamma': 0.01} logp=-4.6337 acc=0.0159
+stationary      kf_learned      {'s2_w': 100.0, 's2': 0.01, 'gamma_init': 0.9, 'lr_gamma': 0.001} logp=-4.5992 acc=0.0182
+stationary      kf_learned      {'s2_w': 100.0, 's2': 0.01, 'gamma_init': 0.99, 'lr_gamma': 0.5} logp=-5.1427 acc=0.0098
+stationary      kf_learned      {'s2_w': 100.0, 's2': 0.01, 'gamma_init': 0.99, 'lr_gamma': 0.1} logp=-4.7917 acc=0.0122
+stationary      kf_learned      {'s2_w': 100.0, 's2': 0.01, 'gamma_init': 0.99, 'lr_gamma': 0.01} logp=-4.6333 acc=0.0158
+stationary      kf_learned      {'s2_w': 100.0, 's2': 0.01, 'gamma_init': 0.99, 'lr_gamma': 0.001} logp=-4.5930 acc=0.0187
+stationary      kf_learned      {'s2_w': 100.0, 's2': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.5} logp=-5.1427 acc=0.0098
+stationary      kf_learned      {'s2_w': 100.0, 's2': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.1} logp=-4.7917 acc=0.0122
+stationary      kf_learned      {'s2_w': 100.0, 's2': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.01} logp=-4.6333 acc=0.0158
+stationary      kf_learned      {'s2_w': 100.0, 's2': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.001} logp=-4.5930 acc=0.0187
+stationary      kf_learned      {'s2_w': 100.0, 's2': 0.01, 'gamma_init': 1.0, 'lr_gamma': 0.5} logp=-5.1427 acc=0.0098
+stationary      kf_learned      {'s2_w': 100.0, 's2': 0.01, 'gamma_init': 1.0, 'lr_gamma': 0.1} logp=-4.7917 acc=0.0122
+stationary      kf_learned      {'s2_w': 100.0, 's2': 0.01, 'gamma_init': 1.0, 'lr_gamma': 0.01} logp=-4.6333 acc=0.0158
+stationary      kf_learned      {'s2_w': 100.0, 's2': 0.01, 'gamma_init': 1.0, 'lr_gamma': 0.001} logp=-4.5930 acc=0.0187
+stationary      online_sgd      {'lr': 0.1} logp=-4.5997 acc=0.0117
+stationary      online_sgd      {'lr': 0.5} logp=-4.5843 acc=0.0185
+stationary      online_sgd      {'lr': 1.0} logp=-4.5677 acc=0.0229
+stationary      online_sgd      {'lr': 5.0} logp=-4.4780 acc=0.0384
+stationary      online_sgd      {'lr': 10.0} logp=-4.4160 acc=0.0459
+non_stationary  kf_stationary   {'s2_w': 0.1, 's2': 0.01} logp=-4.5501 acc=0.1192
+non_stationary  kf_stationary   {'s2_w': 0.1, 's2': 0.1} logp=-4.5657 acc=0.0978
+non_stationary  kf_stationary   {'s2_w': 0.1, 's2': 1.0} logp=-4.5815 acc=0.0640
+non_stationary  kf_stationary   {'s2_w': 1.0, 's2': 0.01} logp=-4.5404 acc=0.1257
+non_stationary  kf_stationary   {'s2_w': 1.0, 's2': 0.1} logp=-4.5501 acc=0.1194
+non_stationary  kf_stationary   {'s2_w': 1.0, 's2': 1.0} logp=-4.5658 acc=0.0951
+non_stationary  kf_stationary   {'s2_w': 10.0, 's2': 0.01} logp=-4.5363 acc=0.1271
+non_stationary  kf_stationary   {'s2_w': 10.0, 's2': 0.1} logp=-4.5405 acc=0.1253
+non_stationary  kf_stationary   {'s2_w': 10.0, 's2': 1.0} logp=-4.5503 acc=0.1170
+non_stationary  kf_stationary   {'s2_w': 100.0, 's2': 0.01} logp=-4.5349 acc=0.1256
+non_stationary  kf_stationary   {'s2_w': 100.0, 's2': 0.1} logp=-4.5365 acc=0.1267
+non_stationary  kf_stationary   {'s2_w': 100.0, 's2': 1.0} logp=-4.5410 acc=0.1218
+non_stationary  kf_learned      {'s2_w': 100.0, 's2': 0.01, 'gamma_init': 0.9, 'lr_gamma': 0.5} logp=-6.6468 acc=0.0106
+non_stationary  kf_learned      {'s2_w': 100.0, 's2': 0.01, 'gamma_init': 0.9, 'lr_gamma': 0.1} logp=-5.9617 acc=0.0166
+non_stationary  kf_learned      {'s2_w': 100.0, 's2': 0.01, 'gamma_init': 0.9, 'lr_gamma': 0.01} logp=-4.7970 acc=0.0360
+non_stationary  kf_learned      {'s2_w': 100.0, 's2': 0.01, 'gamma_init': 0.9, 'lr_gamma': 0.001} logp=-4.4775 acc=0.0942
+non_stationary  kf_learned      {'s2_w': 100.0, 's2': 0.01, 'gamma_init': 0.99, 'lr_gamma': 0.5} logp=-6.6468 acc=0.0106
+non_stationary  kf_learned      {'s2_w': 100.0, 's2': 0.01, 'gamma_init': 0.99, 'lr_gamma': 0.1} logp=-5.9617 acc=0.0166
+non_stationary  kf_learned      {'s2_w': 100.0, 's2': 0.01, 'gamma_init': 0.99, 'lr_gamma': 0.01} logp=-4.7970 acc=0.0360
+non_stationary  kf_learned      {'s2_w': 100.0, 's2': 0.01, 'gamma_init': 0.99, 'lr_gamma': 0.001} logp=-4.4770 acc=0.0943
+non_stationary  kf_learned      {'s2_w': 100.0, 's2': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.5} logp=-6.6468 acc=0.0106
+non_stationary  kf_learned      {'s2_w': 100.0, 's2': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.1} logp=-5.9617 acc=0.0166
+non_stationary  kf_learned      {'s2_w': 100.0, 's2': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.01} logp=-4.7970 acc=0.0360
+non_stationary  kf_learned      {'s2_w': 100.0, 's2': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.001} logp=-4.4770 acc=0.0943
+non_stationary  kf_learned      {'s2_w': 100.0, 's2': 0.01, 'gamma_init': 1.0, 'lr_gamma': 0.5} logp=-6.6468 acc=0.0106
+non_stationary  kf_learned      {'s2_w': 100.0, 's2': 0.01, 'gamma_init': 1.0, 'lr_gamma': 0.1} logp=-5.9617 acc=0.0166
+non_stationary  kf_learned      {'s2_w': 100.0, 's2': 0.01, 'gamma_init': 1.0, 'lr_gamma': 0.01} logp=-4.7970 acc=0.0360
+non_stationary  kf_learned      {'s2_w': 100.0, 's2': 0.01, 'gamma_init': 1.0, 'lr_gamma': 0.001} logp=-4.4770 acc=0.0943
+non_stationary  online_sgd      {'lr': 0.1} logp=-3.7624 acc=0.0647
+non_stationary  online_sgd      {'lr': 0.5} logp=-2.7944 acc=0.1202
+non_stationary  online_sgd      {'lr': 1.0} logp=-2.5793 acc=0.1367
+non_stationary  online_sgd      {'lr': 5.0} logp=-2.4262 acc=0.1531
+non_stationary  online_sgd      {'lr': 10.0} logp=-3.0979 acc=0.1472
+best: {'stationary': {'kf_stationary': {'s2_w': 100.0, 's2': 0.01}, 'kf_fixed_gamma': {'s2_w': 100.0, 's2': 0.01}, 'kf_learned': {'s2_w': 100.0, 's2': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.001}, 'online_sgd': {'lr': 10.0}}, 'non_stationary': {'kf_stationary': {'s2_w': 100.0, 's2': 0.01}, 'kf_fixed_gamma': {'s2_w': 100.0, 's2': 0.01}, 'kf_learned': {'s2_w': 100.0, 's2': 0.01, 'gamma_init': 0.999, 'lr_gamma': 0.001}, 'online_sgd': {'lr': 5.0}}}
