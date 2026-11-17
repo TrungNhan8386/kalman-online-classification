@@ -2,7 +2,7 @@ seed: 0
 wandb:
   entity: nhan-ng-hcmus
   project: kalman-online-classification
-  tags: [reproduction, synthetic]
+  tags: [smoke-test, synthetic]
 data:
   num_steps: 5000
   dim: 20
@@ -11,6 +11,5 @@ data:
   drift_scale: 0.05     # độ lớn drift mỗi bước (gradual)
   switch_every: 1000    # chu kỳ đổi trọng số (abrupt)
 model:
-  method: sgd           # sgd | kalman
+  method: sgd
   lr: 0.1
-  # TODO: điền hyperparameter của Kalman filter theo đúng mô tả trong paper

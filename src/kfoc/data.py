@@ -42,6 +42,53 @@ def drifting_linear_stream(
         yield x, y
 
 
+TIME_SERIES_MEANS = (1.3, 1.0, 1.3, 0.95, 0.6, 0.25, 0.8, 0.5)
+TIME_SERIES_CHANGE_POINTS = (451, 709, 958, 1547, 2147, 2769, 2957)
+
+
+def piecewise_constant_series(length: int = 3058, noise_var: float = 0.01, seed: int = 0):
+    """Piecewise-constant noisy time series of App. E of the paper.
+
+    Args:
+        length: Number of observations (3058 in the paper).
+        noise_var: Variance of the additive Gaussian noise.
+        seed: Seed of the noise.
+
+    Returns:
+        Tuple (y, mean) of arrays of shape (length,): observations and true segment means.
+    """
+    bounds = (0,) + TIME_SERIES_CHANGE_POINTS + (length,)
+    mean = np.concatenate([np.full(b - a, mu) for a, b, mu in
+                           zip(bounds[:-1], bounds[1:], TIME_SERIES_MEANS)])
+    rng = np.random.default_rng(seed)
+    return mean + np.sqrt(noise_var) * rng.standard_normal(length), mean
+
+
+def make_cifar_stream(labels: np.ndarray, stationary: bool, num_tasks: int = 10, seed: int = 0):
+    """Order CIFAR-100 training indices into a stationary or class-incremental stream.
+
+    Args:
+        labels: Integer fine labels, shape (N,).
+        stationary: If True, a random permutation of all examples (one pass).
+            If False, task-agnostic Split-CIFAR100: classes are split into ``num_tasks``
+            consecutive groups (label order 0-9, 10-19, ...), each group shuffled internally.
+        num_tasks: Number of tasks for the non-stationary stream.
+        seed: Seed of the shuffling.
+
+    Returns:
+        Index array of shape (N,) giving the order of the stream.
+    """
+    rng = np.random.default_rng(seed)
+    if stationary:
+        return rng.permutation(len(labels))
+    per_task = (labels.max() + 1) // num_tasks
+    order = []
+    for t in range(num_tasks):
+        idx = np.flatnonzero(labels // per_task == t)
+        order.append(rng.permutation(idx))
+    return np.concatenate(order)
+
+
 def load_cifar100(hf_dataset: str = "uoft-cs/cifar100", split: str = "train"):
     """Download CIFAR-100 from Hugging Face.
 

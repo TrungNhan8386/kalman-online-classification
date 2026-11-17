@@ -1,0 +1,13 @@
+seed: 0
+wandb:
+  entity: nhan-ng-hcmus
+  project: kalman-online-classification
+  tags: [reproduction, timeseries]
+data:
+  length: 3058
+  noise_var: 0.01
+model:          # App. E of the paper
+  s2_w: 0.01
+  s2: 0.05
+  delta0: 0.0   # gamma_0 = 1
+  lr_delta: 1.0

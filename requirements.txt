@@ -7,4 +7,5 @@ datasets>=2.18
 pyyaml>=6.0
 wandb>=0.16
 tqdm>=4.66
+matplotlib>=3.8
 pytest>=7.4
