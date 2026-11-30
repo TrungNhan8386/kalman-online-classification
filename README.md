@@ -107,6 +107,72 @@ Link W&B của từng seed nằm trong [results/tables.md](results/tables.md); h
 5. **Thứ tự lớp trong Split-CIFAR100.** Nhóm chia theo nhãn 0–9, 10–19, …; paper dẫn Lee et al. (2020) mà không nêu thứ tự.
 6. **Baseline Online SGD** trong Bảng 1 của paper fine-tune cả backbone nên không so sánh trực tiếp được; nhóm dùng Online SGD trên cùng feature cố định.
 
+## Phê bình và thực nghiệm chứng minh (chặng poster)
+
+Poster (1 slide A2 dọc) trình bày W1 và W2. W3, W4 được chứng minh ở đây, cạnh bằng chứng. Mọi run của chặng này có tag `empirics` trên W&B; số liệu đầy đủ nằm trong [results/empirics/](results/empirics/).
+
+```bash
+python scripts/run_empirics.py heterogeneous      # W1, synthetic
+python scripts/run_empirics.py partial-cifar      # W1, CIFAR-100 nửa lớp cố định
+python scripts/run_empirics.py stationary         # W2, synthetic
+python scripts/run_empirics.py stationary-cifar   # W2, CIFAR-100 không đổi
+python scripts/run_empirics.py scaling            # W3, wall-clock theo m
+```
+
+Cấu hình trong [configs/empirics.yaml](configs/empirics.yaml); learning rate của δ cho các biến thể học γ được chọn trên một seed kiểm định riêng (seed 1000), số báo cáo lấy trên seed 0–4 (synthetic) hoặc 0–2 (CIFAR). Các biến thể không có trong paper (γ theo tọa độ, học σ², trộn hai bộ lọc, Bayesian Forgetting để đo thời gian) nằm trong [src/kfoc/structured.py](src/kfoc/structured.py) và có test sai phân hữu hạn trong [tests/test_structured.py](tests/test_structured.py).
+
+### Điểm mạnh (có bằng chứng)
+
+1. **Suy diễn chính xác mà rẻ.** Covariance chung cho K lớp cho chi phí O(Km + m²)/bước, không nghịch đảo ma trận. Đo wall-clock ở m = 2048, K = 100: 8.9 ms/mẫu so với 620 ms/mẫu của Bayesian Forgetting O(m³), tức nhanh hơn khoảng 70 lần ([run s9iwu3rr](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/s9iwu3rr)). Trường hợp γ = 1 trùng hồi quy Bayes dạng batch tới 1e-8 (test).
+2. **Tự phát hiện thay đổi không cần nhãn ranh giới.** γ² giảm tại cả 7 change-point của chuỗi thời gian ([t3lsfign](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/t3lsfign)) và giảm tại ranh giới task trên Split-CIFAR100 (hình `results/figures/exp2_non_stationary_curves-accsel.png`).
+3. **Quên có kiểm soát và ổn định.** Drift giữ nguyên prior nên A_n ≼ σ_w²I, không phân kỳ trong mọi run của nhóm; quên nâng average online accuracy trên Split-CIFAR100 từ 12.6% (γ = 1) lên 38.3% (γ học được, xem [results/tables.md](results/tables.md)).
+
+### W1 · Một γ cho mọi trọng số (trên poster)
+
+Bước predict A⁻ = γ²A + (1−γ²)σ_w²I làm mọi hướng của w mất thông tin cùng tốc độ, nên mô hình ngầm giả định cả bài toán trôi đồng đều. Khi chỉ một phần trọng số thay đổi, không có γ chung nào tối ưu cho cả phần đổi lẫn phần không đổi.
+
+| Tỉ lệ tọa độ trôi f | 0% | 10% | 25% | 50% | 75% | 100% |
+|---|---|---|---|---|---|---|
+| Excess MSE, γ chung tốt nhất (oracle) | 0.062 | 0.755 | 1.098 | 1.711 | 2.225 | 2.772 |
+| Excess MSE, γ theo khối tốt nhất (oracle) | 0.062 | 0.251 | 0.534 | 1.139 | 1.845 | 2.772 |
+| Excess MSE, γ chung học được [paper] | 0.277 | 0.734 | 1.216 | 1.848 | 2.400 | 2.942 |
+| Excess MSE, γ theo tọa độ học được (D1) | 0.181 | 0.527 | 0.915 | 1.722 | 2.278 | 3.010 |
+
+Trên CIFAR-100 với 50 lớp cố định và 50 lớp đến theo 5 task: γ = 1 đạt 5.9% trên lớp cố định nhưng 17.4% trên lớp mới; mọi γ < 1 nâng lớp mới lên 23–39% nhưng kéo lớp cố định xuống 1.0–1.6% ([results/empirics/partial_cifar.csv](results/empirics/partial_cifar.csv)).
+**Hướng D1:** Γ = diag(γ_j) theo tọa độ/khối/lớp, A⁻ = ΓAΓ + σ_w²(I − Γ²) vẫn O(m²).
+
+### W2 · γ học được không quay về 1 trên dữ liệu không đổi (trên poster)
+
+Tại γ = 1, ∂log p/∂γ = (r/v)φᵀm + (r²/v² − 1/v)φᵀ(A − σ_w²I)φ với φᵀ(A − σ_w²I)φ ≤ 0. Khi σ² đúng, số hạng thứ hai có kỳ vọng 0 nhưng phép chiếu δ ≥ 0 biến nhiễu thành trôi một chiều; khi σ² đặt thấp, gradient đẩy γ xuống có hệ thống. Kết quả trên dữ liệu không đổi (synthetic, d = 20, 6000 bước):
+
+| Cấu hình | Excess MSE | γ trung bình |
+|---|---|---|
+| γ = 1 (hồi quy Bayes) | 0.062 | 1 |
+| γ học được, ρ = 3e-5 (chọn trên dữ liệu trôi) | 0.277 | 0.9997 |
+| γ học được, ρ = 1e-3 / 1e-2 / 1e-1 | 0.640 / 2.050 / 9.355 | 0.998 / 0.982 / 0.817 |
+| γ học được, σ² = 0.1× giá trị thật | 1.508 | 0.995 |
+| γ và σ² cùng học | 0.512 | 0.999 |
+| Trộn hai bộ lọc γ = 1 và γ học (D2) | 0.068 | ≈ 1 |
+
+Trên CIFAR-100 không đổi, γ học được kém γ = 1 ở cả 5 giá trị σ², chênh tới 2.3 điểm ([results/empirics/stationary_cifar.csv](results/empirics/stationary_cifar.csv)). Khi mọi tọa độ trôi, bộ trộn D2 vẫn giữ được thích nghi (log p −2.106 so với −2.111 của γ học được).
+
+### W3 · Độ phức tạp: lợi thế chỉ có ở m lớn, và vẫn đắt hơn SGD (chỉ trong README)
+
+Paper so sánh với Bayesian Forgetting O(m³) nhưng không so với baseline Online SGD về chi phí. Đo wall-clock (1 luồng BLAS, K = 100, [run s9iwu3rr](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/s9iwu3rr)):
+
+| m | 64 | 128 | 256 | 512 | 1024 | 2048 |
+|---|---|---|---|---|---|---|
+| Kalman (ms/mẫu) | 0.29 | 0.29 | 0.35 | 0.51 | 1.60 | 8.90 |
+| Bayesian Forgetting (ms/mẫu) | 0.10 | 0.28 | 2.74 | 16.2 | 98.5 | 620 |
+| SGD tuyến tính (ms/mẫu) | 0.006 | 0.007 | 0.014 | 0.018 | 0.062 | 0.161 |
+| Bộ nhớ trạng thái Kalman | 0.08 MB | 0.23 MB | 0.73 MB | 2.5 MB | 9.2 MB | 35 MB |
+
+Ở m ≤ 128, chi phí cố định (Monte Carlo S = 50, vòng lặp tuần tự từng mẫu) làm Kalman không nhanh hơn Bayesian Forgetting; ở mọi m, Kalman chậm hơn SGD tuyến tính 25–55 lần và bộ nhớ tăng theo m², không chia batch được vì bước update phải tuần tự.
+
+### W4 · Likelihood thay thế làm tiêu chí MDL chọn sai cấu hình (chỉ trong README)
+
+Với likelihood Gaussian cho nhãn one-hot, xác suất dự đoán trên đặc trưng ngẫu nhiên gần đều (log-prob ≈ −4.4 so với log(1/100) = −4.6). Chọn siêu tham số theo log-prob tích lũy như paper cho γ học được 20.2% trên Split-CIFAR100; chọn theo accuracy cho 38.3% (deck, phần tái lập; [results/tables.md](results/tables.md)).
+
 ## Tái lập được (reproducibility)
 
 - Seed cố định trong config (`seeds: [0, 1, 2]`); seed quyết định khởi tạo backbone, thứ tự stream và nhiễu Monte Carlo. `kfoc.seed.set_seed` cố định `random`, `numpy`, `torch`.

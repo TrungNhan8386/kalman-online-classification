@@ -1,0 +1,36 @@
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from C:\Users\HP\_netrc.
+wandb: Currently logged in as: nhan-ng (nhan-ng-hcmus) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run s9iwu3rr
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261201_012146-s9iwu3rr
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run scaling-wallclock
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/s9iwu3rr
+wandb: updating run metadata; uploading artifact run-s9iwu3rr-wallclock
+wandb: uploading artifact run-s9iwu3rr-wallclock; uploading wandb-metadata.json; uploading requirements.txt; uploading media\table\wallclock_0_c74379de3dd88ca5756f.table.json; uploading wandb-summary.json
+wandb: uploading artifact run-s9iwu3rr-wallclock
+wandb: uploading config.yaml
+wandb: uploading history steps 0-0, summary
+wandb:  View run scaling-wallclock at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/s9iwu3rr
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 1 media file(s), 2 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261201_012146-s9iwu3rr\logs
+64 kalman 0.290 ms/example 0.1 MiB
+64 sgd 0.006 ms/example 0.0 MiB
+64 bayesian_forgetting 0.098 ms/example 0.1 MiB
+128 kalman 0.292 ms/example 0.2 MiB
+128 sgd 0.007 ms/example 0.1 MiB
+128 bayesian_forgetting 0.282 ms/example 0.2 MiB
+256 kalman 0.345 ms/example 0.7 MiB
+256 sgd 0.014 ms/example 0.2 MiB
+256 bayesian_forgetting 2.740 ms/example 0.7 MiB
+512 kalman 0.511 ms/example 2.4 MiB
+512 sgd 0.018 ms/example 0.4 MiB
+512 bayesian_forgetting 16.156 ms/example 2.4 MiB
+1024 kalman 1.595 ms/example 8.8 MiB
+1024 sgd 0.062 ms/example 0.8 MiB
+1024 bayesian_forgetting 98.513 ms/example 8.8 MiB
+2048 kalman 8.896 ms/example 33.6 MiB
+2048 sgd 0.161 ms/example 1.6 MiB
+2048 bayesian_forgetting 619.893 ms/example 33.6 MiB

@@ -1,0 +1,780 @@
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from C:\Users\HP\_netrc.
+wandb: Currently logged in as: nhan-ng (nhan-ng-hcmus) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run eaybp04n
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261201_010221-eaybp04n
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-gamma_1-ratio1.0-lr
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/eaybp04n
+wandb: 500 encountered ({"errors":[{"message":"config invalidated after TLS handshake failed, error = context canceled","path":["upsertBucket"]}],"data":{"upsertBucket":null}}), retrying request
+wandb: updating run metadata; uploading data
+wandb: updating run metadata
+wandb: uploading config.yaml; uploading wandb-metadata.json; uploading requirements.txt; uploading output.log; uploading wandb-summary.json
+wandb: uploading config.yaml; uploading requirements.txt; uploading output.log; uploading wandb-summary.json
+wandb: 
+wandb: Run summary:
+wandb:          avg_logp -1.43811
+wandb:      avg_logp_std 0.00464
+wandb:        excess_mse 0.06213
+wandb:    excess_mse_std 0.02145
+wandb: excess_mse_window 0.00345
+wandb:        mean_gamma 1
+wandb: 
+wandb:  View run stationary-gamma_1-ratio1.0-lr at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/eaybp04n
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261201_010221-eaybp04n\logs
+wandb: setting up run 1v97vx27
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261201_010232-1v97vx27
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-learned_gamma-ratio1.0-lr0.0001
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/1v97vx27
+wandb: updating run metadata; uploading summary
+wandb: uploading summary
+wandb: uploading summary; uploading wandb-metadata.json; uploading requirements.txt; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading wandb-metadata.json; uploading requirements.txt; uploading config.yaml
+wandb: 
+wandb: Run summary:
+wandb:          avg_logp -1.5883
+wandb:      avg_logp_std 0.00667
+wandb:        excess_mse 0.36475
+wandb:    excess_mse_std 0.02741
+wandb: excess_mse_window 0.33574
+wandb:        mean_gamma 0.99941
+wandb: 
+wandb:  View run stationary-learned_gamma-ratio1.0-lr0.0001 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/1v97vx27
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261201_010232-1v97vx27\logs
+wandb: setting up run eh98li3l
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261201_010239-eh98li3l
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-learned_gamma-ratio1.0-lr0.0003
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/eh98li3l
+wandb: updating run metadata; uploading summary
+wandb: updating run metadata
+wandb: uploading wandb-metadata.json; uploading requirements.txt; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading requirements.txt; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading history steps 0-11, summary
+wandb: 
+wandb: Run summary:
+wandb:          avg_logp -1.64135
+wandb:      avg_logp_std 0.00695
+wandb:        excess_mse 0.47153
+wandb:    excess_mse_std 0.03239
+wandb: excess_mse_window 0.45139
+wandb:        mean_gamma 0.9989
+wandb: 
+wandb:  View run stationary-learned_gamma-ratio1.0-lr0.0003 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/eh98li3l
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261201_010239-eh98li3l\logs
+wandb: setting up run iec2wjdz
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261201_010249-iec2wjdz
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-learned_gamma-ratio1.0-lr0.001
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/iec2wjdz
+wandb: updating run metadata; uploading summary
+wandb: uploading summary
+wandb: uploading wandb-summary.json; uploading config.yaml; uploading wandb-metadata.json; uploading requirements.txt
+wandb: uploading config.yaml; uploading wandb-metadata.json; uploading requirements.txt
+wandb: uploading history steps 0-11, summary
+wandb: 
+wandb: Run summary:
+wandb:          avg_logp -1.72119
+wandb:      avg_logp_std 0.00709
+wandb:        excess_mse 0.64036
+wandb:    excess_mse_std 0.04627
+wandb: excess_mse_window 0.6326
+wandb:        mean_gamma 0.99769
+wandb: 
+wandb:  View run stationary-learned_gamma-ratio1.0-lr0.001 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/iec2wjdz
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261201_010249-iec2wjdz\logs
+wandb: setting up run h3oc9xsk
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261201_010257-h3oc9xsk
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-learned_gamma-ratio1.0-lr0.003
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/h3oc9xsk
+wandb: updating run metadata; uploading data
+wandb: uploading wandb-metadata.json; uploading requirements.txt; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run summary:
+wandb:          avg_logp -1.82624
+wandb:      avg_logp_std 0.01125
+wandb:        excess_mse 0.94935
+wandb:    excess_mse_std 0.11452
+wandb: excess_mse_window 0.97208
+wandb:        mean_gamma 0.99477
+wandb: 
+wandb:  View run stationary-learned_gamma-ratio1.0-lr0.003 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/h3oc9xsk
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261201_010257-h3oc9xsk\logs
+wandb: setting up run v0fxarv7
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261201_010305-v0fxarv7
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-learned_gamma-ratio1.0-lr0.01
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/v0fxarv7
+wandb: updating run metadata; uploading summary
+wandb: uploading wandb-metadata.json; uploading requirements.txt; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading wandb-metadata.json; uploading requirements.txt; uploading wandb-summary.json
+wandb: uploading history steps 0-11, summary
+wandb: 
+wandb: Run summary:
+wandb:          avg_logp -2.0073
+wandb:      avg_logp_std 0.01901
+wandb:        excess_mse 2.05043
+wandb:    excess_mse_std 0.46622
+wandb: excess_mse_window 2.64009
+wandb:        mean_gamma 0.98151
+wandb: 
+wandb:  View run stationary-learned_gamma-ratio1.0-lr0.01 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/v0fxarv7
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261201_010305-v0fxarv7\logs
+wandb: setting up run ezyyw511
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261201_010314-ezyyw511
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-learned_gamma-ratio1.0-lr0.03
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/ezyyw511
+wandb: updating run metadata; uploading data
+wandb: updating run metadata
+wandb: uploading wandb-summary.json; uploading config.yaml; uploading wandb-metadata.json; uploading requirements.txt
+wandb: uploading wandb-summary.json; uploading config.yaml; uploading wandb-metadata.json
+wandb: uploading history steps 0-11, summary
+wandb: 
+wandb: Run summary:
+wandb:          avg_logp -2.24379
+wandb:      avg_logp_std 0.06259
+wandb:        excess_mse 4.98944
+wandb:    excess_mse_std 1.78998
+wandb: excess_mse_window 5.61725
+wandb:        mean_gamma 0.91973
+wandb: 
+wandb:  View run stationary-learned_gamma-ratio1.0-lr0.03 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/ezyyw511
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261201_010314-ezyyw511\logs
+wandb: setting up run frh4nvhl
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261201_010324-frh4nvhl
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-learned_gamma-ratio1.0-lr0.1
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/frh4nvhl
+wandb: updating run metadata; uploading data
+wandb: updating run metadata
+wandb: uploading wandb-metadata.json; uploading requirements.txt; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading wandb-metadata.json; uploading requirements.txt; uploading config.yaml
+wandb: uploading history steps 0-11, summary
+wandb: 
+wandb: Run summary:
+wandb:          avg_logp -2.50968
+wandb:      avg_logp_std 0.08972
+wandb:        excess_mse 9.35492
+wandb:    excess_mse_std 3.40108
+wandb: excess_mse_window 9.77538
+wandb:        mean_gamma 0.81719
+wandb: 
+wandb:  View run stationary-learned_gamma-ratio1.0-lr0.1 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/frh4nvhl
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261201_010324-frh4nvhl\logs
+wandb: setting up run teyrynvt
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261201_010330-teyrynvt
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-gamma_1-ratio0.1-lr
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/teyrynvt
+wandb: updating run metadata; uploading summary
+wandb: uploading wandb-metadata.json; uploading requirements.txt; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading history steps 0-11, summary
+wandb: 
+wandb: Run summary:
+wandb:          avg_logp -4.8187
+wandb:      avg_logp_std 0.0469
+wandb:        excess_mse 0.06855
+wandb:    excess_mse_std 0.01811
+wandb: excess_mse_window 0.00345
+wandb:        mean_gamma 1
+wandb: 
+wandb:  View run stationary-gamma_1-ratio0.1-lr at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/teyrynvt
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261201_010330-teyrynvt\logs
+wandb: setting up run 6m0y867w
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261201_010339-6m0y867w
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-learned_gamma-ratio0.1-lr3e-05
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/6m0y867w
+wandb: updating run metadata; uploading summary
+wandb: uploading wandb-metadata.json; uploading requirements.txt; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading requirements.txt; uploading wandb-summary.json
+wandb: uploading wandb-summary.json
+wandb: 
+wandb: Run summary:
+wandb:          avg_logp -1.8863
+wandb:      avg_logp_std 0.0149
+wandb:        excess_mse 1.50776
+wandb:    excess_mse_std 0.09056
+wandb: excess_mse_window 1.56084
+wandb:        mean_gamma 0.99479
+wandb: 
+wandb:  View run stationary-learned_gamma-ratio0.1-lr3e-05 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/6m0y867w
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261201_010339-6m0y867w\logs
+wandb: setting up run plrihxi3
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261201_010348-plrihxi3
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-learned_gamma_and_noise-ratio0.1-lr3e-05
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/plrihxi3
+wandb: updating run metadata; uploading summary
+wandb: uploading requirements.txt; uploading wandb-summary.json; uploading config.yaml; uploading wandb-metadata.json
+wandb: uploading requirements.txt; uploading wandb-summary.json; uploading wandb-metadata.json
+wandb: uploading history steps 0-11, summary
+wandb: 
+wandb: Run summary:
+wandb:          avg_logp -1.88425
+wandb:      avg_logp_std 0.01376
+wandb:        excess_mse 1.49728
+wandb:    excess_mse_std 0.08477
+wandb: excess_mse_window 1.54272
+wandb:        mean_gamma 0.99485
+wandb: 
+wandb:  View run stationary-learned_gamma_and_noise-ratio0.1-lr3e-05 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/plrihxi3
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261201_010348-plrihxi3\logs
+wandb: setting up run o0qawjst
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261201_010356-o0qawjst
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-mixture-ratio0.1-lr3e-05
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/o0qawjst
+wandb: updating run metadata; uploading summary
+wandb: uploading wandb-summary.json; uploading config.yaml; uploading wandb-metadata.json; uploading requirements.txt
+wandb: uploading wandb-summary.json; uploading config.yaml; uploading requirements.txt
+wandb: uploading history steps 0-11, summary
+wandb: 
+wandb: Run summary:
+wandb:          avg_logp -1.87787
+wandb:      avg_logp_std 0.01501
+wandb:        excess_mse 1.27742
+wandb:    excess_mse_std 0.07527
+wandb: excess_mse_window 1.30093
+wandb:        mean_gamma 0.99543
+wandb: 
+wandb:  View run stationary-mixture-ratio0.1-lr3e-05 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/o0qawjst
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261201_010356-o0qawjst\logs
+wandb: setting up run qfc6opcs
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261201_010402-qfc6opcs
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-gamma_1-ratio0.25-lr
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/qfc6opcs
+wandb: updating run metadata; uploading summary
+wandb: uploading summary
+wandb: uploading config.yaml; uploading wandb-metadata.json; uploading requirements.txt; uploading wandb-summary.json
+wandb: uploading history steps 0-11, summary
+wandb: 
+wandb: Run summary:
+wandb:          avg_logp -2.25662
+wandb:      avg_logp_std 0.0187
+wandb:        excess_mse 0.06507
+wandb:    excess_mse_std 0.0192
+wandb: excess_mse_window 0.00345
+wandb:        mean_gamma 1
+wandb: 
+wandb:  View run stationary-gamma_1-ratio0.25-lr at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/qfc6opcs
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261201_010402-qfc6opcs\logs
+wandb: setting up run k0bp4z2h
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261201_010408-k0bp4z2h
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-learned_gamma-ratio0.25-lr3e-05
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/k0bp4z2h
+wandb: updating run metadata; uploading summary
+wandb: updating run metadata
+wandb: uploading wandb-metadata.json; uploading requirements.txt; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading history steps 0-11, summary
+wandb: 
+wandb: Run summary:
+wandb:          avg_logp -1.81499
+wandb:      avg_logp_std 0.01262
+wandb:        excess_mse 1.18522
+wandb:    excess_mse_std 0.06328
+wandb: excess_mse_window 1.22614
+wandb:        mean_gamma 0.99634
+wandb: 
+wandb:  View run stationary-learned_gamma-ratio0.25-lr3e-05 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/k0bp4z2h
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261201_010408-k0bp4z2h\logs
+wandb: setting up run 26vkpfm5
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261201_010416-26vkpfm5
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-learned_gamma_and_noise-ratio0.25-lr3e-05
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/26vkpfm5
+wandb: updating run metadata
+wandb: updating run metadata; uploading summary
+wandb: uploading wandb-metadata.json; uploading requirements.txt; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading wandb-metadata.json; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading history steps 0-11, summary
+wandb: 
+wandb: Run summary:
+wandb:          avg_logp -1.80156
+wandb:      avg_logp_std 0.00641
+wandb:        excess_mse 1.12669
+wandb:    excess_mse_std 0.04011
+wandb: excess_mse_window 1.11891
+wandb:        mean_gamma 0.99669
+wandb: 
+wandb:  View run stationary-learned_gamma_and_noise-ratio0.25-lr3e-05 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/26vkpfm5
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261201_010416-26vkpfm5\logs
+wandb: setting up run k0ghqx66
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261201_010425-k0ghqx66
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-mixture-ratio0.25-lr3e-05
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/k0ghqx66
+wandb: updating run metadata; uploading summary
+wandb: uploading wandb-metadata.json; uploading requirements.txt; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading requirements.txt; uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run summary:
+wandb:          avg_logp -1.76945
+wandb:      avg_logp_std 0.01132
+wandb:        excess_mse 0.78298
+wandb:    excess_mse_std 0.03828
+wandb: excess_mse_window 0.75524
+wandb:        mean_gamma 0.99756
+wandb: 
+wandb:  View run stationary-mixture-ratio0.25-lr3e-05 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/k0ghqx66
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261201_010425-k0ghqx66\logs
+wandb: setting up run 2evu7og8
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261201_010431-2evu7og8
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-gamma_1-ratio0.5-lr
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/2evu7og8
+wandb: updating run metadata; uploading summary
+wandb: uploading summary
+wandb: uploading wandb-metadata.json; uploading requirements.txt; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading wandb-metadata.json; uploading requirements.txt; uploading wandb-summary.json
+wandb: uploading wandb-metadata.json
+wandb: uploading history steps 0-11, summary
+wandb: 
+wandb: Run summary:
+wandb:          avg_logp -1.5958
+wandb:      avg_logp_std 0.00932
+wandb:        excess_mse 0.06306
+wandb:    excess_mse_std 0.0202
+wandb: excess_mse_window 0.00345
+wandb:        mean_gamma 1
+wandb: 
+wandb:  View run stationary-gamma_1-ratio0.5-lr at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/2evu7og8
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261201_010431-2evu7og8\logs
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261201_010438-bwtwg61h
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-learned_gamma-ratio0.5-lr3e-05
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/bwtwg61h
+wandb: updating run metadata; uploading summary
+wandb: uploading config.yaml; uploading wandb-metadata.json; uploading requirements.txt; uploading wandb-summary.json
+wandb: uploading config.yaml; uploading wandb-metadata.json; uploading requirements.txt
+wandb: uploading history steps 0-11, summary
+wandb: 
+wandb: Run summary:
+wandb:          avg_logp -1.69852
+wandb:      avg_logp_std 0.00988
+wandb:        excess_mse 0.74228
+wandb:    excess_mse_std 0.03942
+wandb: excess_mse_window 0.74713
+wandb:        mean_gamma 0.99823
+wandb: 
+wandb:  View run stationary-learned_gamma-ratio0.5-lr3e-05 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/bwtwg61h
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261201_010438-bwtwg61h\logs
+wandb: setting up run yska8qm3
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261201_010447-yska8qm3
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-learned_gamma_and_noise-ratio0.5-lr3e-05
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/yska8qm3
+wandb: updating run metadata; uploading summary
+wandb: uploading wandb-metadata.json; uploading requirements.txt; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading requirements.txt
+wandb: 
+wandb: Run summary:
+wandb:          avg_logp -1.67564
+wandb:      avg_logp_std 0.00906
+wandb:        excess_mse 0.66577
+wandb:    excess_mse_std 0.03561
+wandb: excess_mse_window 0.61851
+wandb:        mean_gamma 0.99859
+wandb: 
+wandb:  View run stationary-learned_gamma_and_noise-ratio0.5-lr3e-05 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/yska8qm3
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261201_010447-yska8qm3\logs
+wandb: setting up run 1bfv0ia0
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261201_010455-1bfv0ia0
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-mixture-ratio0.5-lr3e-05
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/1bfv0ia0
+wandb: updating run metadata; uploading summary
+wandb: uploading summary
+wandb: uploading wandb-metadata.json; uploading requirements.txt; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading wandb-metadata.json; uploading requirements.txt; uploading config.yaml
+wandb: uploading history steps 0-11, summary
+wandb: 
+wandb: Run summary:
+wandb:          avg_logp -1.56922
+wandb:      avg_logp_std 0.00931
+wandb:        excess_mse 0.23084
+wandb:    excess_mse_std 0.0167
+wandb: excess_mse_window 0.20299
+wandb:        mean_gamma 0.99948
+wandb: 
+wandb:  View run stationary-mixture-ratio0.5-lr3e-05 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/1bfv0ia0
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261201_010455-1bfv0ia0\logs
+wandb: setting up run 6hsqx1ju
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261201_010503-6hsqx1ju
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-learned_gamma-ratio1.0-lr3e-05
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/6hsqx1ju
+wandb: updating run metadata; uploading summary
+wandb: uploading wandb-metadata.json; uploading requirements.txt; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading wandb-metadata.json; uploading requirements.txt; uploading wandb-summary.json
+wandb: uploading history steps 0-11, summary
+wandb: 
+wandb: Run summary:
+wandb:          avg_logp -1.54424
+wandb:      avg_logp_std 0.00618
+wandb:        excess_mse 0.27685
+wandb:    excess_mse_std 0.02398
+wandb: excess_mse_window 0.23804
+wandb:        mean_gamma 0.99969
+wandb: 
+wandb:  View run stationary-learned_gamma-ratio1.0-lr3e-05 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/6hsqx1ju
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261201_010503-6hsqx1ju\logs
+wandb: setting up run rotien6k
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261201_010510-rotien6k
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-learned_gamma_and_noise-ratio1.0-lr3e-05
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/rotien6k
+wandb: updating run metadata; uploading summary
+wandb: uploading summary
+wandb: uploading wandb-summary.json; uploading config.yaml; uploading wandb-metadata.json; uploading requirements.txt
+wandb: uploading wandb-metadata.json
+wandb: uploading history steps 0-11, summary
+wandb: 
+wandb: Run summary:
+wandb:          avg_logp -1.62469
+wandb:      avg_logp_std 0.00144
+wandb:        excess_mse 0.51186
+wandb:    excess_mse_std 0.01299
+wandb: excess_mse_window 0.54661
+wandb:        mean_gamma 0.9989
+wandb: 
+wandb:  View run stationary-learned_gamma_and_noise-ratio1.0-lr3e-05 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/rotien6k
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261201_010510-rotien6k\logs
+wandb: setting up run 1rqn5ilr
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261201_010518-1rqn5ilr
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-mixture-ratio1.0-lr3e-05
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/1rqn5ilr
+wandb: updating run metadata; uploading summary
+wandb: updating run metadata
+wandb: uploading wandb-metadata.json; uploading requirements.txt; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading wandb-metadata.json; uploading requirements.txt; uploading wandb-summary.json
+wandb: uploading history steps 0-11, summary
+wandb: 
+wandb: Run summary:
+wandb:          avg_logp -1.44245
+wandb:      avg_logp_std 0.00464
+wandb:        excess_mse 0.06837
+wandb:    excess_mse_std 0.02114
+wandb: excess_mse_window 0.00998
+wandb:        mean_gamma 0.99997
+wandb: 
+wandb:  View run stationary-mixture-ratio1.0-lr3e-05 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/1rqn5ilr
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261201_010518-1rqn5ilr\logs
+wandb: setting up run if9h4j0x
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261201_010525-if9h4j0x
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-gamma_1-ratio2.0-lr
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/if9h4j0x
+wandb: updating run metadata; uploading summary
+wandb: uploading wandb-metadata.json; uploading requirements.txt; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading history steps 0-11, summary
+wandb: 
+wandb: Run summary:
+wandb:          avg_logp -1.53197
+wandb:      avg_logp_std 0.00234
+wandb:        excess_mse 0.06301
+wandb:    excess_mse_std 0.0233
+wandb: excess_mse_window 0.00346
+wandb:        mean_gamma 1
+wandb: 
+wandb:  View run stationary-gamma_1-ratio2.0-lr at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/if9h4j0x
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261201_010525-if9h4j0x\logs
+wandb: setting up run ifte11sd
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261201_010533-ifte11sd
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-learned_gamma-ratio2.0-lr3e-05
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/ifte11sd
+wandb: updating run metadata; uploading summary
+wandb: uploading wandb-metadata.json; uploading requirements.txt; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading wandb-metadata.json; uploading requirements.txt; uploading wandb-summary.json
+wandb: 
+wandb: Run summary:
+wandb:          avg_logp -1.56077
+wandb:      avg_logp_std 0.00312
+wandb:        excess_mse 0.10063
+wandb:    excess_mse_std 0.02279
+wandb: excess_mse_window 0.04893
+wandb:        mean_gamma 0.99998
+wandb: 
+wandb:  View run stationary-learned_gamma-ratio2.0-lr3e-05 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/ifte11sd
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261201_010533-ifte11sd\logs
+wandb: setting up run 6xh32i8q
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261201_010541-6xh32i8q
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-learned_gamma_and_noise-ratio2.0-lr3e-05
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/6xh32i8q
+wandb: updating run metadata; uploading summary
+wandb: uploading summary
+wandb: uploading summary; uploading wandb-metadata.json; uploading requirements.txt; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading history steps 0-11, summary
+wandb: 
+wandb: Run summary:
+wandb:          avg_logp -1.61564
+wandb:      avg_logp_std 0.00089
+wandb:        excess_mse 0.48055
+wandb:    excess_mse_std 0.01609
+wandb: excess_mse_window 0.54045
+wandb:        mean_gamma 0.99893
+wandb: 
+wandb:  View run stationary-learned_gamma_and_noise-ratio2.0-lr3e-05 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/6xh32i8q
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261201_010541-6xh32i8q\logs
+wandb: setting up run jmn08llh
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261201_010550-jmn08llh
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-mixture-ratio2.0-lr3e-05
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/jmn08llh
+wandb: updating run metadata; uploading summary
+wandb: uploading summary
+wandb: uploading wandb-metadata.json; uploading requirements.txt; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading history steps 0-11, summary
+wandb: 
+wandb: Run summary:
+wandb:          avg_logp -1.53592
+wandb:      avg_logp_std 0.00238
+wandb:        excess_mse 0.0643
+wandb:    excess_mse_std 0.02301
+wandb: excess_mse_window 0.00496
+wandb:        mean_gamma 1.0
+wandb: 
+wandb:  View run stationary-mixture-ratio2.0-lr3e-05 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/jmn08llh
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261201_010550-jmn08llh\logs
+wandb: setting up run wqibcien
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261201_010557-wqibcien
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-gamma_1-ratio4.0-lr
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/wqibcien
+wandb: updating run metadata; uploading summary
+wandb: uploading wandb-metadata.json; uploading requirements.txt; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading requirements.txt; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading history steps 0-11, summary
+wandb: 
+wandb: Run summary:
+wandb:          avg_logp -1.7516
+wandb:      avg_logp_std 0.00127
+wandb:        excess_mse 0.06713
+wandb:    excess_mse_std 0.02652
+wandb: excess_mse_window 0.00347
+wandb:        mean_gamma 1
+wandb: 
+wandb:  View run stationary-gamma_1-ratio4.0-lr at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/wqibcien
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261201_010557-wqibcien\logs
+wandb: setting up run 0eu80q5w
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261201_010607-0eu80q5w
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-learned_gamma-ratio4.0-lr3e-05
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/0eu80q5w
+wandb: updating run metadata; uploading summary
+wandb: updating run metadata
+wandb: uploading config.yaml; uploading wandb-metadata.json; uploading requirements.txt; uploading wandb-summary.json
+wandb: uploading requirements.txt
+wandb: uploading history steps 0-11, summary
+wandb: 
+wandb: Run summary:
+wandb:          avg_logp -1.75563
+wandb:      avg_logp_std 0.0017
+wandb:        excess_mse 0.07052
+wandb:    excess_mse_std 0.0269
+wandb: excess_mse_window 0.0105
+wandb:        mean_gamma 1.0
+wandb: 
+wandb:  View run stationary-learned_gamma-ratio4.0-lr3e-05 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/0eu80q5w
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261201_010607-0eu80q5w\logs
+wandb: setting up run a1vzeyhb
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261201_010614-a1vzeyhb
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-learned_gamma_and_noise-ratio4.0-lr3e-05
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/a1vzeyhb
+wandb: updating run metadata; uploading summary
+wandb: uploading summary; uploading config.yaml; uploading wandb-metadata.json; uploading requirements.txt; uploading wandb-summary.json
+wandb: uploading config.yaml; uploading requirements.txt; uploading wandb-summary.json
+wandb: 
+wandb: Run summary:
+wandb:          avg_logp -1.61762
+wandb:      avg_logp_std 0.00125
+wandb:        excess_mse 0.46697
+wandb:    excess_mse_std 0.02125
+wandb: excess_mse_window 0.53727
+wandb:        mean_gamma 0.99895
+wandb: 
+wandb:  View run stationary-learned_gamma_and_noise-ratio4.0-lr3e-05 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/a1vzeyhb
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261201_010614-a1vzeyhb\logs
+wandb: setting up run ejfq2vud
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in D:\HK7_K24\NMHM\project\kalman-online-classification\wandb\run-20261201_010619-ejfq2vud
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run stationary-mixture-ratio4.0-lr3e-05
+wandb:  View project at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb:  View run at https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/ejfq2vud
+wandb: updating run metadata; uploading summary
+wandb: uploading wandb-summary.json; uploading config.yaml; uploading wandb-metadata.json; uploading requirements.txt
+wandb: uploading wandb-summary.json; uploading config.yaml; uploading wandb-metadata.json
+wandb: 
+wandb: Run summary:
+wandb:          avg_logp -1.75313
+wandb:      avg_logp_std 0.0014
+wandb:        excess_mse 0.06776
+wandb:    excess_mse_std 0.02657
+wandb: excess_mse_window 0.00472
+wandb:        mean_gamma 1.0
+wandb: 
+wandb:  View run stationary-mixture-ratio4.0-lr3e-05 at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/ejfq2vud
+wandb:  View project at: https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20261201_010619-ejfq2vud\logs
+['gamma_1', 1.0, '', -1.4381057735721636, 0.062130979057191026, 0.021450487261471477, 1.0]
+['learned_gamma', 1.0, 0.0001, -1.588301465656318, 0.3647538867502973, 0.027407273328080902, 0.9994061567709801]
+['learned_gamma', 1.0, 0.0003, -1.6413492862993582, 0.47153426763435624, 0.03239168092129135, 0.9989024602806463]
+['learned_gamma', 1.0, 0.001, -1.7211902556425873, 0.6403622332538055, 0.04627278380861943, 0.9976922433041532]
+['learned_gamma', 1.0, 0.003, -1.8262439671602728, 0.9493487766589395, 0.11452233014881975, 0.994772865653815]
+['learned_gamma', 1.0, 0.01, -2.0072950318900578, 2.0504338423137316, 0.4662248580344544, 0.981510469794516]
+['learned_gamma', 1.0, 0.03, -2.243793988588037, 4.989443056601971, 1.7899828242504328, 0.9197282690630247]
+['learned_gamma', 1.0, 0.1, -2.5096802480742872, 9.354921925645291, 3.4010755719509094, 0.8171886681299758]
+['gamma_1', 0.1, '', -4.818702265860742, 0.06855425828968424, 0.018112361948778744, 1.0]
+['learned_gamma', 0.1, 3e-05, -1.8863018302298733, 1.5077587034496902, 0.09056419343083978, 0.9947857078873819]
+['learned_gamma_and_noise', 0.1, 3e-05, -1.8842523820432746, 1.497275894311112, 0.08477487276118617, 0.994852372081785]
+['mixture', 0.1, 3e-05, -1.8778658481204438, 1.2774235313204578, 0.07527014193551174, 0.995428527528085]
+['gamma_1', 0.25, '', -2.2566195395997566, 0.0650656613270472, 0.019203483210778582, 1.0]
+['learned_gamma', 0.25, 3e-05, -1.8149861785578907, 1.1852207838240463, 0.06328284731667061, 0.9963376777218826]
+['learned_gamma_and_noise', 0.25, 3e-05, -1.8015567107859742, 1.1266886162283827, 0.04011184895647531, 0.9966919156611722]
+['mixture', 0.25, 3e-05, -1.7694498448479983, 0.7829778820699056, 0.038282499521694484, 0.9975570321937239]
+['gamma_1', 0.5, '', -1.5958042418814276, 0.06306367818862113, 0.02020116880741864, 1.0]
+['learned_gamma', 0.5, 3e-05, -1.698524290051017, 0.7422789736495866, 0.03941504682189231, 0.9982275019440309]
+['learned_gamma_and_noise', 0.5, 3e-05, -1.675643875704719, 0.6657655690284988, 0.03560917080476397, 0.9985854166191774]
+['mixture', 0.5, 3e-05, -1.5692238088532426, 0.23083897864434313, 0.016704188838101416, 0.9994769010513711]
+['learned_gamma', 1.0, 3e-05, -1.5442379511495221, 0.27684743533114764, 0.023976380930170627, 0.9996926209065145]
+['learned_gamma_and_noise', 1.0, 3e-05, -1.6246917036723527, 0.5118623595166787, 0.012985247708969354, 0.9989024298678414]
+['mixture', 1.0, 3e-05, -1.442454551681297, 0.06837310009815145, 0.02113779442334986, 0.9999708053198886]
+['gamma_1', 2.0, '', -1.5319657280531673, 0.06301349062893137, 0.02330408957872724, 1.0]
+['learned_gamma', 2.0, 3e-05, -1.5607720364057776, 0.10062943132519542, 0.022786417068871412, 0.9999760657555953]
+['learned_gamma_and_noise', 2.0, 3e-05, -1.6156403130589392, 0.4805514700078487, 0.01609031215389909, 0.9989339138063876]
+['mixture', 2.0, 3e-05, -1.5359180486965336, 0.06429912363882452, 0.023011900048798776, 0.9999965260095598]
+['gamma_1', 4.0, '', -1.7516049101767588, 0.06713216170913919, 0.026520996558328937, 1.0]
+['learned_gamma', 4.0, 3e-05, -1.7556338108180665, 0.07051946889060061, 0.026900216664008395, 0.9999983430354149]
+['learned_gamma_and_noise', 4.0, 3e-05, -1.6176186682674412, 0.46697167025340425, 0.021248189572810276, 0.9989510219339752]
+['mixture', 4.0, 3e-05, -1.7531312919875581, 0.06775825419501878, 0.0265699102098902, 0.9999993858293426]

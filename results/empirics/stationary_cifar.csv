@@ -1,0 +1,11 @@
+s2,method,acc,acc_std,acc_stable,acc_drifting,mean_gamma,wandb_url
+0.003,gamma1.0,0.14304666666666666,0.0009721911106133148,0.11718666666666666,0.16890666666666665,1.0,https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/jlyy1ddn
+0.003,learned,0.11956666666666667,0.004462864052999548,0.09565333333333333,0.14347999999999997,0.9997973374870059,https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/oskftjn5
+0.01,gamma1.0,0.13949999999999999,0.0020231328840851306,0.11254666666666667,0.16645333333333334,1.0,https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/8qnv656o
+0.01,learned,0.12660666666666667,0.0031142396967621003,0.10108,0.15213333333333331,0.9998405448644956,https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/vbd3b13v
+0.03,gamma1.0,0.13265333333333332,0.002871205708795899,0.10502666666666667,0.16028,1.0,https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/cytcdhpf
+0.03,learned,0.12437333333333334,0.0032725661015308573,0.09696,0.15178666666666665,0.9998577947420183,https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/gk0znjrs
+0.1,gamma1.0,0.12016666666666666,0.0027004361787599357,0.09246666666666666,0.14786666666666667,1.0,https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/hu6la8gu
+0.1,learned,0.11331999999999999,0.003343291791034703,0.08616,0.14048000000000002,0.999854643179376,https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/jgyenktj
+0.3,gamma1.0,0.10502666666666667,0.003147288074235059,0.07924,0.13081333333333334,1.0,https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/5ru42sw9
+0.3,learned,0.09654,0.0040635944679556805,0.07202666666666667,0.12105333333333333,0.9998352634221229,https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/7ogdrmni
