@@ -108,7 +108,7 @@ def run_stream(x, y, order, learner, chunk_size: int, always_markov: bool,
     task_acc = [float(t.mean()) for t in np.array_split(hits, num_tasks)]
     return {"avg_online_accuracy": correct / seen, "avg_log_prob": logp_sum / seen,
             "acc_curve": np.array(acc_curve), "gamma_curve": np.array(gamma_curve),
-            "task_accuracy": task_acc}
+            "task_accuracy": task_acc, "hits": hits}
 
 
 def prepare(cfg: dict, setting: str, seed: int):

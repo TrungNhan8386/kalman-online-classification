@@ -1,0 +1,35 @@
+# Empirical demonstration (poster stage). All runs are tagged "empirics" on W&B.
+wandb:
+  entity: nhan-ng-hcmus
+  project: kalman-online-classification
+features_dir: features
+synthetic:            # W1 and W2 on linear-Gaussian streams
+  num_steps: 6000
+  dim: 20
+  switch_every: 300
+  noise_var: 1.0
+  s2_w: 1.0
+  seeds: [0, 1, 2, 3, 4]
+  val_seed: 1000      # used only to pick the learning rate of delta
+  lr_grid: [0.00003, 0.0001, 0.0003, 0.001, 0.003, 0.01]   # for tuning
+  lr_sweep: [0.0001, 0.0003, 0.001, 0.003, 0.01, 0.03, 0.1]  # W2 (a)
+  fracs: [0.0, 0.1, 0.25, 0.5, 0.75, 1.0]
+  gamma_grid: [0.9, 0.95, 0.98, 0.99, 0.995, 0.998, 0.999, 1.0]
+  s2_ratios: [0.1, 0.25, 0.5, 1.0, 2.0, 4.0]
+  lr_noise: 0.01
+  mixture_eps: 0.01   # mixing of the two filter weights towards uniform (D2)
+cifar:                # random ResNet-18 features, hyperparameters of the accuracy-selected rows
+  seeds: [0, 1, 2]
+  s2_w: 0.1
+  s2: 0.01
+  lr_gamma: 0.001
+  num_stable: 50
+  num_tasks: 5
+  gamma_grid: [0.999, 0.9995, 0.9999, 1.0]
+  s2_grid: [0.003, 0.01, 0.03, 0.1, 0.3]
+scaling:              # W3
+  dims: [64, 128, 256, 512, 1024, 2048]
+  num_classes: 100
+  num_examples: 1000
+  bf_max_dim: 2048
+  bf_examples: 200
