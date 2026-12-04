@@ -48,14 +48,14 @@ Kết luận: nhận định "có thể quay về 1" **chỉ đúng khi σ² kh�
 ## 4. Mục tiêu và độ phức tạp
 
 - **Mục tiêu.** Gradient theo γ chỉ nhìn một mẫu và bỏ qua ảnh hưởng của γ lên các bước sau (posterior trước coi là hằng). Hệ quả dự đoán: γ phản ứng chậm tại change-point (độ trễ cỡ 1/ρ mẫu) và nhiễu giữa các change-point. [KIỂM TRA bằng W2]
-- **Độ phức tạp.** Paper nêu O(m²) cho hồi quy và O(Km + m²) cho phân loại; khi m > K thì O(m²) [1]. Online SGD tuyến tính là O(Km). Với K = 100: m = 64 thì Km = 6 400 so với m² = 4 096; m = 2048 thì Km ≈ 2·10⁵ so với m² ≈ 4·10⁶, tức Kalman đắt hơn SGD cỡ 20×. Về bộ nhớ: A cần m² phần tử. Con số O(m³) của Bayesian Forgetting lấy từ slide của nhóm; **chưa tìm thấy so sánh chi phí này trong paper**, cần kiểm tra lại trước khi đưa lên poster. Đo thực tế thuộc W3 (#5).
+- **Độ phức tạp.** Paper nêu O(m²) cho hồi quy và O(Km + m²) cho phân loại; khi m > K thì O(m²) [1]. Online SGD tuyến tính là O(Km). Với K = 100: m = 64 thì Km = 6 400 so với m² = 4 096; m = 2048 thì Km ≈ 2·10⁵ so với m² ≈ 4·10⁶, tức Kalman đắt hơn SGD cỡ 20×. Về bộ nhớ: A cần m² phần tử. Với m = 512, K = 100: Km ≈ 5,1×10⁴ và m² ≈ 2,6×10⁵, tổng ≈ 3,1×10⁵ phép nhân, cỡ 6× SGD tuyến tính. So với Bayesian Forgetting (giữ Λ = A⁻¹ nên phải nghịch đảo, ≈ m³): chênh ≈ 430× ở m = 512 và ≈ 1 500× ở m = 2048, K = 713, tỉ lệ xấp xỉ m (slide Độ phức tạp của Khang). Lưu ý: đây là phân tích giải tích của nhóm, **paper không đưa so sánh chi phí này**, nên khi đưa lên poster phải ghi là ước lượng của nhóm. Đo thời gian và bộ nhớ thực tế thuộc W3 (#5).
 
 ## 5. Điểm mạnh (≥ 3)
 
-1. **Một khung thống nhất, rẻ hơn lọc đầy đủ.** Hiệp phương sai dùng chung nên chi phí O(Km + m²) thay vì theo từng lớp [1]. Bằng chứng: W3 (#5).
+1. **Chi phí mỗi bước thấp nhờ hiệp phương sai dùng chung.** Chi phí O(Km + m²) thay vì O(Km²) nếu mỗi lớp một σ² [1]. Bằng chứng từ deck (slide Độ phức tạp của Khang, ước lượng số phép nhân mỗi bước): m = 512, K = 100 cho 3,1×10⁵ so với 1,3×10⁸ của Bayesian Forgetting (chênh ≈ 430×); m = 2048, K = 713 cho 5,7×10⁶ so với 8,6×10⁹ (≈ 1 500×). Đây là đếm phép nhân giải tích, thời gian đo thực tế thuộc W3 (#5).
 2. **Học tốc độ quên từ dữ liệu.** Trên chuỗi có 7 change-point, γ học được cho log mật độ dự đoán 0.435 so với −0.909 khi γ = 1 (tái lập của nhóm, README repo, run W&B trong bảng ánh xạ).
 3. **Thu được lợi ích rõ trên dữ liệu không dừng.** Trên CIFAR-100 non-stationary, γ học được đạt 38.3% accuracy (chọn siêu tham số theo accuracy) so với 12.6% của γ = 1 (README repo).
-4. **Suy giảm êm khi dữ liệu thực ra ổn định ở mức mô hình đúng** (ρ nhỏ, bảng ở mục 3: γ ≈ 0.93), nghĩa là không sụp đổ.
+4. **Thứ tự phương pháp khớp với paper.** Trên non-stationary CIFAR-100 (chọn theo accuracy, 3 seed): γ = 1 là 12.59%, γ = 0.999 là 29.71%, γ học được là 38.30% (README repo, tái lập).
 
 ## 6. Hạn chế lý thuyết (≥ 4; chọn 2 lên poster)
 
