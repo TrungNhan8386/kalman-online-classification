@@ -161,8 +161,33 @@ Mọi γ < 1 kéo accuracy của 50 lớp cố định về gần mức đoán n
 
 ### W2 — γ học được không quay về 1 trên dữ liệu không đổi (poster, #4)
 
-Lập luận đầy đủ ở [research/critique.md](research/critique.md) mục 3 (gradient một mẫu có nhiễu + phép chiếu δ ≥ 0 + σ² đặt thấp). Bằng chứng do #4 cung cấp: **[CHỜ SỐ LIỆU VÀ LINK W&B TỪ #4 — @TranTai35 điền]**.
-Một quan sát phụ từ thí nghiệm W1 phù hợp với W2: ở f = 0 (không có gì trôi), γ chung học được có excess MSE 0.0070 so với 0.0043 của γ = 1 (+63%, [run](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-sharedlearned-f000), [γ = 1](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-gamma1-f000)), và learning rate tốt nhất là giá trị nhỏ nhất của lưới, tức "học γ càng ít càng tốt" khi dữ liệu không đổi.
+Lập luận đầy đủ ở [research/critique.md](research/critique.md) mục 3: gradient một mẫu có nhiễu cộng phép chiếu δ ≥ 0 tạo bước ngẫu nhiên có chắn phản xạ, nên E[δ] > 0; σ² đặt thấp đẩy γ xuống thêm. Code, test và bảng đầy đủ thuộc PR #13 (`src/kfoc/w2.py`, `scripts/run_w2_synthetic.py`, `scripts/run_w2_cifar.py`, [results/empirics/w2_tables.md](results/empirics/w2_tables.md)).
+
+**Thí nghiệm 1 — hồi quy tuyến tính không đổi** (m = 20, 5 000 mẫu, σ² thật = 0.25, 5 seed; excess MSE và γ trung bình ở 20% cuối luồng):
+
+| σ² mô hình / thật | γ = 1 | γ học được, ρ = 0.01 | ρ = 0.1 | ρ = 1 |
+|---|---|---|---|---|
+| 0.25× | 0.0012 | 0.367 (γ = 0.957) | 0.589 (γ = 0.879) | 0.976 (γ = 0.286) |
+| **1× (đúng)** | [0.0012](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w2syn-v1-stationary-gamma1-m1p0) | [0.125 (γ = 0.993)](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w2syn-v1-stationary-learned-r0p01-m1p0) | [0.337 (γ = 0.958)](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w2syn-v1-stationary-learned-r0p1-m1p0) | [0.813 (γ = 0.655)](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w2syn-v1-stationary-learned-r1p0-m1p0) |
+| 4× | 0.0012 | 0.012 (γ = 1.000) | 0.041 (γ = 0.999) | 0.181 (γ = 0.986) |
+
+Dự đoán được xác nhận: ngay cả khi σ² đúng, γ học được dừng dưới 1 và excess MSE lớn hơn γ = 1 từ ≈ 100× (ρ = 0.01) đến ≈ 680× (ρ = 1); σ² đặt thấp thì tệ hơn, σ² đặt cao thì gần như không hại (không đối xứng). Nhận định "trong trường hợp xấu nhất có thể quay về γ = 1" của paper (mục 4.2.1) không đúng với cách học γ bằng SGD một mẫu.
+
+**Thí nghiệm 2 — CIFAR-100 không đổi, quét σ²** (`scripts/run_w2_cifar.py`, stream stationary của phần tái lập, các siêu tham số khác lấy từ `configs/cifar100_hparams.yaml`, 3 seed; average online accuracy %):
+
+| σ² | γ = 1 | γ học được | γ cuối (học được) |
+|---|---|---|---|
+| 0.003 | **14.31 ± 0.08** | 4.40 ± 0.27 | 0.9920 |
+| 0.01 | 13.94 ± 0.18 | 4.88 ± 0.24 | 0.9932 |
+| 0.03 | 13.23 ± 0.20 | 7.07 ± 0.15 | 0.9969 |
+| 0.1 | 11.95 ± 0.26 | 7.91 ± 0.15 | 0.9981 |
+| 0.3 | 10.17 ± 0.23 | 6.63 ± 0.23 | 0.9987 |
+
+Trên dữ liệu không hề đổi, γ học được vẫn dừng ở 0.992–0.999 và accuracy thấp hơn γ = 1 ở **mọi** σ²; σ² càng nhỏ thì γ càng thấp và khoảng cách càng lớn (14.31% so với 4.40% ở σ² = 0.003), đúng dự đoán H3. Link W&B từng run trong `results/empirics/w2_cifar.csv` (id `w2cifar-v1-*`), hình `results/figures/w2_cifar_sigma.png`.
+
+
+**Hướng phát triển D2** (cùng thí nghiệm 1): (a) học thêm σ² online **không** sửa được (γ cuối 0.85–0.93, σ² học được hội tụ về ≈ 0.13 so với 0.25 thật); (b) trộn hai bộ lọc γ = 1 và γ học được theo p(y_n | y_{1:n−1}) trả về đúng excess MSE của γ = 1 (0.0012) khi σ² ≥ 0.5× giá trị thật, nhưng đi theo bộ lọc γ học được khi σ² ≤ 0.25× vì bộ lọc đó có log mật độ dự đoán cao hơn. Khi trọng số đổi đột ngột mỗi 1 000 mẫu, bộ trộn (share = 0.01) vẫn thích nghi: excess MSE toàn luồng 0.347 so với 0.867 của γ = 1 và 0.388 của γ học được.
+Ngoài ra, ở thí nghiệm W1 với f = 0, γ chung học được cũng có excess MSE 0.0070 so với 0.0043 của γ = 1 ([run](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-sharedlearned-f000), [γ = 1](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-gamma1-f000)).
 
 ### W3 — Chi phí O(Km + m²) so với các lựa chọn khác (README, #5)
 
@@ -192,7 +217,7 @@ Bảng đủ (cả m = 128) trong [results/empirics/w1_w3_tables.md](results/emp
 ### Hướng phát triển
 
 - **D1 (cho W1):** γ theo tọa độ hoặc theo nhóm, đã cài và đo ở trên.
-- **D2 (cho W2):** học thêm σ² online, hoặc trộn hai bộ lọc γ = 1 và γ học được theo p(y_n | y_{1:n−1}) — xem #4.
+- **D2 (cho W2):** trộn hai bộ lọc γ = 1 và γ học được theo p(y_n | y_{1:n−1}) sửa được khi σ² không bị đặt quá thấp; học σ² online không sửa được (W2 ở trên).
 
 ### Chạy lại chặng phê bình
 
@@ -214,7 +239,8 @@ Nhóm chạy với `WANDB_MODE=offline` và id run cố định (`run_version` t
 | W1 — hồi quy, f = 10% | `scripts/run_w1_synthetic.py` | [γ chung](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-sharedgrid-f010), [γ theo khối](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-blockoracle-f010), [D1](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-coordlearned-f010) | γ chung sai số gấp 2.55× γ theo khối; D1 giảm 20% so với γ chung học được |
 | W1 — hồi quy, f = 0% và 100% | `scripts/run_w1_synthetic.py` | [f0 γ chung](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-sharedgrid-f000), [f100 γ chung](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-sharedgrid-f100), [f100 khối](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-blockoracle-f100) | Hai đầu không có khoảng cách, đúng dự đoán |
 | W1 — CIFAR-100 lớp cố định + lớp mới | `scripts/run_w1_cifar.py` | [γ = 1](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-g1p0-s0), [γ = 0.9999](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-g0p9999-s0), [γ học được](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-learned-s0) (seed 0; đủ 3 seed ở bảng trên) | γ < 1 đưa lớp cố định từ 8.1% về ~1–2% trong khi lớp mới cần γ < 1 |
-| W2 | (#4) | [chờ #4] | |
+| W2 — hồi quy không đổi | `scripts/run_w2_synthetic.py` (#13) | [γ học được, ρ = 0.1](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w2syn-v1-stationary-learned-r0p1-m1p0), [γ = 1](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w2syn-v1-stationary-gamma1-m1p0) | σ² đúng mà γ vẫn dừng ở 0.958, excess MSE gấp ≈ 280× γ = 1 |
+| W2 — CIFAR-100 không đổi | `scripts/run_w2_cifar.py` (#13) | xem `results/empirics/w2_cifar.csv` | accuracy của γ học được so với γ = 1 theo σ² |
 | W3 — chi phí theo m | `scripts/run_w3_scaling.py` | [Kalman](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w3-v1-kalmanfixed), [BF](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w3-v1-bayesforget), [SGD](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w3-v1-sgd) | Kalman 2–13× SGD; BF 11–22× Kalman ở m ≥ 512 |
 | W4 — tiêu chí chọn | `scripts/run_cifar100.py --mode table / table_acc` | [MDL](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/k72496w9), [accuracy](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/j2mlt24t) | 20.2% so với 38.3% chỉ do tiêu chí chọn |
 
