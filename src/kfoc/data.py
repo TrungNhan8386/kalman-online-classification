@@ -89,6 +89,35 @@ def make_cifar_stream(labels: np.ndarray, stationary: bool, num_tasks: int = 10,
     return np.concatenate(order)
 
 
+def partial_shift_stream(labels: np.ndarray, num_new_tasks: int, seed: int):
+    """Order CIFAR-100 indices so that even labels are always present and odd labels arrive in tasks.
+
+    Args:
+        labels: Integer fine labels, shape (N,).
+        num_new_tasks: Number of segments; the 50 odd labels are split into this many
+            consecutive groups (1, 3, ..., 19 first).
+        seed: Seed of the shuffling.
+
+    Returns:
+        Tuple (order, stable): index array of shape (N,) and a boolean array of shape (N,)
+        telling, for each stream position, whether the example belongs to a stable class.
+    """
+    rng = np.random.default_rng(seed)
+    stable_parts = [[] for _ in range(num_new_tasks)]
+    for c in np.arange(0, labels.max() + 1, 2):          # stratified: 1/num_new_tasks of each class
+        for t, part in enumerate(np.array_split(rng.permutation(np.flatnonzero(labels == c)), num_new_tasks)):
+            stable_parts[t].append(part)
+    stable_parts = [np.concatenate(p) for p in stable_parts]
+    new_labels = np.arange(1, labels.max() + 1, 2)
+    new_groups = np.array_split(new_labels, num_new_tasks)
+    order = []
+    for t in range(num_new_tasks):
+        seg = np.concatenate([stable_parts[t], np.flatnonzero(np.isin(labels, new_groups[t]))])
+        order.append(rng.permutation(seg))
+    order = np.concatenate(order)
+    return order, labels[order] % 2 == 0
+
+
 def load_cifar100(hf_dataset: str = "uoft-cs/cifar100", split: str = "train"):
     """Download CIFAR-100 from Hugging Face.
 
