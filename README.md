@@ -16,20 +16,30 @@ Term project môn **Introduction to Machine Learning (HCMUS)**: đọc hiểu, t
 │   ├── timeseries.yaml            # thí nghiệm 1 (siêu tham số của Phụ lục E)
 │   ├── cifar100.yaml              # thí nghiệm 2-3: stream, feature, các biến thể
 │   ├── cifar100_hparams.yaml      # siêu tham số chọn theo MDL (do select_hparams.py ghi)
-│   └── cifar100_hparams_acc.yaml  # siêu tham số chọn theo accuracy (phân tích độ lệch)
+│   ├── cifar100_hparams_acc.yaml  # siêu tham số chọn theo accuracy (phân tích độ lệch)
+│   ├── empirics_w1.yaml           # W1: một γ chung khi chỉ một phần trọng số trôi
+│   └── empirics_w3.yaml           # W3: đo thời gian mỗi mẫu theo m
 ├── scripts/
 │   ├── run_timeseries.py          # thí nghiệm 1
 │   ├── extract_features.py        # feature cố định từ ResNet-18 khởi tạo ngẫu nhiên
 │   ├── select_hparams.py          # grid search theo tiêu chí MDL (Phụ lục F.1)
 │   ├── run_cifar100.py            # thí nghiệm 2 (--mode table / table_acc) và 3 (--mode sweep)
 │   ├── make_tables.py             # bảng so sánh paper vs nhóm -> results/tables.md
-│   └── make_figures.py            # hình cho deck -> results/figures/
+│   ├── make_figures.py            # hình cho deck -> results/figures/
+│   ├── run_w1_synthetic.py        # W1: hồi quy với f% tọa độ trôi
+│   ├── run_w1_cifar.py            # W1: CIFAR-100, 50 lớp cố định + 50 lớp mới
+│   ├── run_w3_scaling.py          # W3: thời gian và bộ nhớ theo m
+│   └── make_empirics_figures.py   # bảng/hình W1, W3 -> results/empirics/, results/figures/
 ├── src/kfoc/
 │   ├── kalman.py                  # Kalman filter: hồi quy (Sec. 2, App. B) và phân loại (Sec. 2.1)
 │   ├── cifar.py                   # đánh giá prequential theo chunk, baseline online SGD tuyến tính
 │   ├── data.py                    # chuỗi thời gian App. E, dựng stream CIFAR-100, tải dữ liệu HF
+│   ├── percoord.py                # Kalman hồi quy với Γ = diag(γ_j): γ cố định, γ chung học được, γ theo tọa độ (D1)
+│   ├── forgetting.py              # Bayesian Forgetting dạng precision và SGD từng mẫu (đối chứng cho W3)
 │   ├── seed.py, tracking.py, metrics.py, models.py, stream.py
-├── results/                       # bảng, hình, log của mọi lần chạy
+├── results/                       # bảng, hình, log của mọi lần chạy (results/empirics/ cho chặng phê bình)
+├── research/critique.md           # phê bình lý thuyết (#2)
+├── poster/                        # nội dung chữ và số liệu cho poster (#6)
 └── tests/                         # kiểm tra đạo hàm theo δ, α và trường hợp γ = 1
 ```
 
@@ -107,6 +117,109 @@ Link W&B của từng seed nằm trong [results/tables.md](results/tables.md); h
 5. **Thứ tự lớp trong Split-CIFAR100.** Nhóm chia theo nhãn 0–9, 10–19, …; paper dẫn Lee et al. (2020) mà không nêu thứ tự.
 6. **Baseline Online SGD** trong Bảng 1 của paper fine-tune cả backbone nên không so sánh trực tiếp được; nhóm dùng Online SGD trên cùng feature cố định.
 
+## Phê bình và thực nghiệm chứng minh
+
+Chặng cuối của project: phê bình lý thuyết ([research/critique.md](research/critique.md), #2) rồi chứng minh từng hạn chế bằng thí nghiệm thiết kế riêng cho nó. Mọi run của chặng này có tag W&B `empirics` cùng tag `W1`…`W4`; seed cố định ghi trong config. Hai hạn chế nổi bật nhất (W1, W2) lên poster; W3, W4 được trình bày đầy đủ ở đây theo yêu cầu đề bài.
+
+### Điểm mạnh (có bằng chứng)
+
+1. **Học được tốc độ quên từ dữ liệu.** Trên chuỗi có 7 change-point, γ học được cho log mật độ dự đoán 0.435 so với −0.909 khi γ = 1 ([t3lsfign](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/t3lsfign), [x1s9tyb2](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/x1s9tyb2)).
+2. **Thắng rõ trên dữ liệu không dừng.** Split-CIFAR100, γ học được đạt 38.30 ± 0.61% so với 12.59 ± 0.14% của γ = 1 ([results/tables.md](results/tables.md), thí nghiệm 2b).
+3. **Thứ tự phương pháp khớp paper** (γ = 1 < γ = 0.999 < γ học được) trên non-stationary khi siêu tham số chọn theo accuracy (thí nghiệm 2b).
+4. **Rẻ hơn hẳn cách quên dạng precision.** Hiệp phương sai dùng chung cho K lớp cho chi phí O(Km + m²). Đo thực tế (W3 bên dưới): ở m = 512, Kalman 0.53 ms/mẫu so với 5.87 ms/mẫu của Bayesian Forgetting (11×), ở m = 1024 là 22×.
+
+### W1 — Một γ vô hướng cho mọi trọng số (poster, #3)
+
+**Lập luận.** Bước predict nhân cùng γ cho mọi tọa độ (M⁻ = γM, A⁻ = γ²A + (1−γ²)σ_w²I). Khi chỉ một phần trọng số đổi, γ < 1 cần cho phần đổi lại làm quên phần không đổi; một γ chung phải thỏa hiệp. Dự đoán: khoảng cách giữa γ chung tốt nhất và γ theo khối bằng 0 khi f = 0 hoặc f = 100% và dương ở f trung gian.
+
+**Thí nghiệm 1 — hồi quy, f% tọa độ trôi** (`scripts/run_w1_synthetic.py`, m = 20, 6 000 mẫu, f% tọa độ rút lại mỗi 500 bước, mô hình đúng σ² = 0.1, σ_w² = 1; γ và ρ chọn trên seed dò 100, báo cáo 5 seed 0–4). Excess MSE = trung bình (dự đoán − tín hiệu không nhiễu)²:
+
+| f | γ = 1 | γ chung, dò lưới | γ theo khối (oracle) | γ chung học được (paper) | γ theo tọa độ học được (D1) | γ chung / khối |
+|---|---|---|---|---|---|---|
+| 0% | 0.0043 | 0.0043 | 0.0043 | 0.0070 | 0.0052 | 1.00× |
+| 10% | 0.1096 | [0.0383](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-sharedgrid-f010) | [0.0150](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-blockoracle-f010) | [0.0372](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-sharedlearned-f010) | [0.0297](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-coordlearned-f010) | **2.55×** |
+| 25% | 0.2422 | [0.0539](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-sharedgrid-f025) | [0.0280](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-blockoracle-f025) | [0.0558](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-sharedlearned-f025) | [0.0481](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-coordlearned-f025) | 1.92× |
+| 50% | 0.4599 | [0.0772](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-sharedgrid-f050) | [0.0533](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-blockoracle-f050) | [0.0806](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-sharedlearned-f050) | [0.0766](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-coordlearned-f050) | 1.45× |
+| 75% | 0.7001 | [0.1002](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-sharedgrid-f075) | [0.0857](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-blockoracle-f075) | [0.1025](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-sharedlearned-f075) | [0.1019](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-coordlearned-f075) | 1.17× |
+| 100% | 0.9284 | [0.1164](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-sharedgrid-f100) | [0.1164](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-blockoracle-f100) | [0.1200](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-sharedlearned-f100) | [0.1242](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-coordlearned-f100) | 1.00× |
+
+Độ lệch chuẩn qua seed và link của mọi ô trong [results/empirics/w1_w3_tables.md](results/empirics/w1_w3_tables.md); hình [results/figures/w1_synthetic.png](results/figures/w1_synthetic.png). Dự đoán được xác nhận: khoảng cách lớn nhất ở f = 10% (2.55×) và bằng 1.00× ở hai đầu.
+
+**Thí nghiệm 2 — CIFAR-100, 50 lớp cố định + 50 lớp mới** (`scripts/run_w1_cifar.py`, feature ResNet-18 ngẫu nhiên cố định như phần tái lập; 50 nhãn chẵn có mặt đều suốt stream, 50 nhãn lẻ đến theo 5 task 10 lớp; mọi biến thể dùng chung σ_w² = 0.1, σ² = 0.01, không α; 3 seed). Online accuracy (%):
+
+| Biến thể | Lớp cố định | Lớp mới | Toàn bộ | W&B |
+|---|---|---|---|---|
+| γ = 1 | **8.12 ± 0.15** | 16.67 ± 0.19 | 12.39 ± 0.17 | [s0](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-g1p0-s0) [s1](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-g1p0-s1) [s2](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-g1p0-s2) |
+| γ = 0.9999 | 1.89 ± 0.15 | **36.89 ± 0.62** | 19.39 ± 0.38 | [s0](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-g0p9999-s0) [s1](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-g0p9999-s1) [s2](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-g0p9999-s2) |
+| γ = 0.9995 | 1.18 ± 0.08 | 27.85 ± 0.63 | 14.52 ± 0.32 | [s0](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-g0p9995-s0) [s1](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-g0p9995-s1) [s2](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-g0p9995-s2) |
+| γ = 0.999 | 1.15 ± 0.11 | 20.74 ± 0.87 | 10.94 ± 0.41 | [s0](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-g0p999-s0) [s1](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-g0p999-s1) [s2](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-g0p999-s2) |
+| γ học được | 1.31 ± 0.10 | 32.04 ± 0.99 | 16.68 ± 0.52 | [s0](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-learned-s0) [s1](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-learned-s1) [s2](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-learned-s2) |
+
+Mọi γ < 1 kéo accuracy của 50 lớp cố định về gần mức đoán ngẫu nhiên (1%), trong khi lớp mới cần γ < 1. Với γ = 1, accuracy lớp cố định tăng dần qua 5 task (≈ 1.8% → 13.9%); với γ học được nó dao động quanh 1% (cột `acc_stable_per_task` trong [results/empirics/w1_cifar.csv](results/empirics/w1_cifar.csv)). Lưu ý khi đọc: trong mỗi task, một lớp cố định có 100 mẫu còn một lớp mới có 500 mẫu, nên một phần sụt giảm đến từ việc lệch tần suất lớp; nhưng γ = 1 cũng gặp lệch tần suất này mà vẫn giữ được 8.1%, nên khoảng 8.1% → 1.3% là do quên. Hình [results/figures/w1_cifar.png](results/figures/w1_cifar.png).
+
+**Hướng phát triển D1 — γ theo tọa độ** (`src/kfoc/percoord.py`, mode `coord`): Γ = diag(γ_j), M⁻ = ΓM, A⁻ = ΓAΓ + σ_w²(I − Γ²), prior vẫn bất biến, chi phí vẫn O(m²); mỗi δ_j học bằng gradient của log p (đạo hàm kiểm tra bằng sai phân hữu hạn trong `tests/test_percoord.py`). Ở f = 10% giảm excess MSE từ 0.0372 (γ chung học được) xuống 0.0297 (−20%), nhưng vẫn cách xa oracle 0.0150 và mất lợi thế khi f ≥ 75%: m tham số học bằng gradient một mẫu thì nhiễu hơn. Bước tiếp theo hợp lý là γ theo nhóm (ví dụ một γ cho mỗi lớp, tức mỗi cột của M) để giảm số tham số.
+
+### W2 — γ học được không quay về 1 trên dữ liệu không đổi (poster, #4)
+
+Lập luận đầy đủ ở [research/critique.md](research/critique.md) mục 3 (gradient một mẫu có nhiễu + phép chiếu δ ≥ 0 + σ² đặt thấp). Bằng chứng do #4 cung cấp: **[CHỜ SỐ LIỆU VÀ LINK W&B TỪ #4 — @TranTai35 điền]**.
+Một quan sát phụ từ thí nghiệm W1 phù hợp với W2: ở f = 0 (không có gì trôi), γ chung học được có excess MSE 0.0070 so với 0.0043 của γ = 1 (+63%, [run](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-sharedlearned-f000), [γ = 1](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-gamma1-f000)), và learning rate tốt nhất là giá trị nhỏ nhất của lưới, tức "học γ càng ít càng tốt" khi dữ liệu không đổi.
+
+### W3 — Chi phí O(Km + m²) so với các lựa chọn khác (README, #5)
+
+**Lập luận.** Paper nêu O(m²) mỗi bước cho hồi quy và O(Km + m²) cho phân loại (Titsias et al., mục 2 và 2.1); online SGD tuyến tính là O(Km) và bộ nhớ Km, Kalman cần thêm m² số cho A. Paper **không** so sánh chi phí với Bayesian Forgetting; con số "≈ m³" trong deck và critique là phân tích của nhóm (cài trực tiếp dạng precision phải phân rã Cholesky mỗi bước).
+
+**Thí nghiệm** (`scripts/run_w3_scaling.py`, K = 100, feature ngẫu nhiên, 1 luồng CPU, trung vị 5 lần đo; mỗi phương pháp một run: [Kalman γ cố định](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w3-v1-kalmanfixed), [Kalman γ học được](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w3-v1-kalmanlearned), [Bayesian Forgetting](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w3-v1-bayesforget), [SGD](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w3-v1-sgd)):
+
+| m | Kalman, γ cố định (ms/mẫu) | Kalman, γ học được | Bayesian Forgetting | SGD tuyến tính | Kalman / SGD | BF / Kalman | Bộ nhớ A (MiB) |
+|---|---|---|---|---|---|---|---|
+| 64 | 0.225 | 0.473 | 0.137 | 0.035 | 6.4× | 0.6× | 0.08 |
+| 256 | 0.298 | 0.572 | 1.050 | 0.064 | 4.7× | 3.5× | 0.70 |
+| 512 | 0.532 | 0.810 | 5.867 | 0.105 | 5.0× | 11.0× | 2.39 |
+| 1024 | 1.416 | 2.013 | 31.666 | 0.674 | 2.1× | 22.4× | 8.78 |
+| 2048 | 14.786 | 22.123 | 224.361 | 1.158 | 12.8× | 15.2× | 33.56 |
+
+Bảng đủ (cả m = 128) trong [results/empirics/w1_w3_tables.md](results/empirics/w1_w3_tables.md), hình [results/figures/w3_scaling.png](results/figures/w3_scaling.png). Kết luận:
+- Kalman luôn đắt hơn SGD tuyến tính (2–13× mỗi mẫu) và cần bộ nhớ m², 34 MiB ở m = 2048 so với 1.6 MiB của SGD. Từ m = 1024 lên 2048 thời gian Kalman tăng 10× (nhiều hơn mức 4× của m²) vì A không còn vừa cache, nên ở m lớn chi phí thực tế còn tệ hơn bậc lý thuyết.
+- So với Bayesian Forgetting, Kalman nhanh hơn 11–22× ở m ≥ 512. Mức chênh này **nhỏ hơn nhiều** so với ước lượng đếm phép nhân trước đây của nhóm (≈ 430× ở m = 512) vì phân rã Cholesky dùng BLAS-3 hiệu quả còn cập nhật hạng 1 của Kalman bị giới hạn bởi băng thông bộ nhớ. Con số 430× trong deck và critique nên được thay bằng số đo này.
+- Ở m nhỏ (≤ 128) chi phí bị chi phối bởi overhead Python, nên các tỉ lệ ở đó không phản ánh bậc phức tạp.
+
+### W4 — Kết luận phụ thuộc tiêu chí chọn siêu tham số (README, #5)
+
+**Lập luận.** Paper chọn siêu tham số theo log-prob tích lũy (MDL), theo Phụ lục F.1 của paper (bản ICLR). Với feature ngẫu nhiên, xác suất dự đoán gần đều trên 100 lớp, nên log-prob giữa các cấu hình chênh rất ít và không đi cùng accuracy; khi đó thứ hạng phương pháp phụ thuộc tiêu chí chọn.
+
+**Bằng chứng** (phần tái lập, cùng code và seed, chỉ đổi tiêu chí chọn): trên Split-CIFAR100 với γ học được, chọn theo log-prob cho **20.20 ± 0.87%** ([s0](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/k72496w9) [s1](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/t3nl6w1t) [s2](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/c0md8j2p)), chọn theo accuracy cho **38.30 ± 0.61%** ([s0](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/j2mlt24t) [s1](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/28rvqt75) [s2](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/cvllkk2s)). Theo MDL thì γ học được (20.2%) **thua** γ = 0.999 cố định (25.3%), trái với Bảng 1 của paper; theo accuracy thì thắng (38.3% so với 29.7%). Bảng 170 cấu hình của grid search: [j1vhtapx](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/j1vhtapx), [jrem6thx](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/jrem6thx). Nguyên nhân chính: cấu hình MDL chọn có calibration α, cấu hình accuracy cao nhất thì không (mục "Các nguồn độ lệch" ở trên).
+
+### Hướng phát triển
+
+- **D1 (cho W1):** γ theo tọa độ hoặc theo nhóm, đã cài và đo ở trên.
+- **D2 (cho W2):** học thêm σ² online, hoặc trộn hai bộ lọc γ = 1 và γ học được theo p(y_n | y_{1:n−1}) — xem #4.
+
+### Chạy lại chặng phê bình
+
+```bash
+python scripts/run_w1_synthetic.py --workers 24      # W1 hồi quy, ~1 phút
+python scripts/extract_features.py                   # nếu chưa có feature
+python scripts/run_w1_cifar.py --workers 15          # W1 CIFAR-100, ~15 run
+python scripts/run_w3_scaling.py                     # W3, chạy khi máy rảnh, ~5 phút
+python scripts/make_empirics_figures.py              # bảng và hình
+python -m pytest tests
+```
+
+Nhóm chạy với `WANDB_MODE=offline` và id run cố định (`run_version` trong config), rồi `wandb sync wandb/offline-run-*` để đẩy lên project chung, nên link trong bảng trên được biết trước.
+
+### Bảng ánh xạ chặng phê bình → code → W&B
+
+| Thí nghiệm | Script | W&B run | Run cho thấy gì |
+|---|---|---|---|
+| W1 — hồi quy, f = 10% | `scripts/run_w1_synthetic.py` | [γ chung](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-sharedgrid-f010), [γ theo khối](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-blockoracle-f010), [D1](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-coordlearned-f010) | γ chung sai số gấp 2.55× γ theo khối; D1 giảm 20% so với γ chung học được |
+| W1 — hồi quy, f = 0% và 100% | `scripts/run_w1_synthetic.py` | [f0 γ chung](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-sharedgrid-f000), [f100 γ chung](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-sharedgrid-f100), [f100 khối](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-blockoracle-f100) | Hai đầu không có khoảng cách, đúng dự đoán |
+| W1 — CIFAR-100 lớp cố định + lớp mới | `scripts/run_w1_cifar.py` | [γ = 1](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-g1p0-s0), [γ = 0.9999](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-g0p9999-s0), [γ học được](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-learned-s0) (seed 0; đủ 3 seed ở bảng trên) | γ < 1 đưa lớp cố định từ 8.1% về ~1–2% trong khi lớp mới cần γ < 1 |
+| W2 | (#4) | [chờ #4] | |
+| W3 — chi phí theo m | `scripts/run_w3_scaling.py` | [Kalman](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w3-v1-kalmanfixed), [BF](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w3-v1-bayesforget), [SGD](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w3-v1-sgd) | Kalman 2–13× SGD; BF 11–22× Kalman ở m ≥ 512 |
+| W4 — tiêu chí chọn | `scripts/run_cifar100.py --mode table / table_acc` | [MDL](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/k72496w9), [accuracy](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/j2mlt24t) | 20.2% so với 38.3% chỉ do tiêu chí chọn |
+
+Bayesian Forgetting trong `src/kfoc/forgetting.py` do nhóm tự cài từ mô tả của Kurle et al. [7] chỉ để đối chứng chi phí; không có thư viện mới nào ngoài bảng dưới.
+
 ## Tái lập được (reproducibility)
 
 - Seed cố định trong config (`seeds: [0, 1, 2]`); seed quyết định khởi tạo backbone, thứ tự stream và nhiễu Monte Carlo. `kfoc.seed.set_seed` cố định `random`, `numpy`, `torch`.
@@ -131,3 +244,4 @@ Phần đóng góp cốt lõi của paper (Kalman filter trên trọng số tuy�
 [4] Q. Lhoest et al., "Datasets: A community library for natural language processing," in *Proc. EMNLP: System Demonstrations*, 2021.
 [5] L. Biewald, "Experiment tracking with Weights and Biases," 2020. [Online]. Available: https://wandb.ai
 [6] J. D. Hunter, "Matplotlib: A 2D graphics environment," *Computing in Science & Engineering*, vol. 9, no. 3, pp. 90–95, 2007.
+[7] R. Kurle, B. Cseke, A. Klushyn, P. van der Smagt, and S. Günnemann, "Continual learning with Bayesian neural networks for non-stationary data," in *Proc. ICLR*, 2020.

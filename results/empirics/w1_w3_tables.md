@@ -1,0 +1,41 @@
+# Bảng kết quả W1 và W3 (sinh bởi scripts/make_empirics_figures.py)
+
+## W1 — hồi quy tuyến tính, chỉ một phần trọng số trôi (excess MSE, 5 seed)
+
+| f | γ = 1 | γ chung, dò lưới | γ theo khối (oracle) | γ chung học được (paper) | γ theo tọa độ học được (D1) | γ chung / γ theo khối |
+|---|---|---|---|---|---|---|
+| 0% | 0.0043 ± 0.0014 [run](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-gamma1-f000) | 0.0043 ± 0.0014 [run](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-sharedgrid-f000) | 0.0043 ± 0.0014 [run](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-blockoracle-f000) | 0.0070 ± 0.0012 [run](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-sharedlearned-f000) | 0.0052 ± 0.0013 [run](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-coordlearned-f000) | 1.00× |
+| 10% | 0.1096 ± 0.0351 [run](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-gamma1-f010) | 0.0383 ± 0.0059 [run](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-sharedgrid-f010) | 0.0150 ± 0.0040 [run](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-blockoracle-f010) | 0.0372 ± 0.0070 [run](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-sharedlearned-f010) | 0.0297 ± 0.0048 [run](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-coordlearned-f010) | 2.55× |
+| 25% | 0.2422 ± 0.0411 [run](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-gamma1-f025) | 0.0539 ± 0.0074 [run](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-sharedgrid-f025) | 0.0280 ± 0.0039 [run](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-blockoracle-f025) | 0.0558 ± 0.0077 [run](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-sharedlearned-f025) | 0.0481 ± 0.0062 [run](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-coordlearned-f025) | 1.92× |
+| 50% | 0.4599 ± 0.0891 [run](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-gamma1-f050) | 0.0772 ± 0.0122 [run](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-sharedgrid-f050) | 0.0533 ± 0.0082 [run](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-blockoracle-f050) | 0.0806 ± 0.0123 [run](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-sharedlearned-f050) | 0.0766 ± 0.0125 [run](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-coordlearned-f050) | 1.45× |
+| 75% | 0.7001 ± 0.1092 [run](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-gamma1-f075) | 0.1002 ± 0.0120 [run](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-sharedgrid-f075) | 0.0857 ± 0.0095 [run](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-blockoracle-f075) | 0.1025 ± 0.0128 [run](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-sharedlearned-f075) | 0.1019 ± 0.0105 [run](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-coordlearned-f075) | 1.17× |
+| 100% | 0.9284 ± 0.1206 [run](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-gamma1-f100) | 0.1164 ± 0.0083 [run](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-sharedgrid-f100) | 0.1164 ± 0.0083 [run](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-blockoracle-f100) | 0.1200 ± 0.0087 [run](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-sharedlearned-f100) | 0.1242 ± 0.0101 [run](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1syn-v1-coordlearned-f100) | 1.00× |
+
+Giá trị được chọn trên seed dò 100 (γ cho dò lưới/oracle, ρ cho bản học được):
+
+- γ = 1: f=0% → 1.0, f=10% → 1.0, f=25% → 1.0, f=50% → 1.0, f=75% → 1.0, f=100% → 1.0
+- γ chung, dò lưới: f=0% → 1.0, f=10% → 0.9995, f=25% → 0.9995, f=50% → 0.999, f=75% → 0.998, f=100% → 0.998
+- γ theo khối (oracle): f=0% → 1.0, f=10% → 0.999, f=25% → 0.998, f=50% → 0.998, f=75% → 0.997, f=100% → 0.998
+- γ chung học được (paper): f=0% → 3e-07, f=10% → 1e-06, f=25% → 1e-06, f=50% → 1e-06, f=75% → 3e-06, f=100% → 3e-06
+- γ theo tọa độ học được (D1): f=0% → 3e-07, f=10% → 1e-05, f=25% → 3e-05, f=50% → 3e-05, f=75% → 3e-05, f=100% → 3e-05
+
+## W1 — CIFAR-100, 50 lớp cố định + 50 lớp mới theo 5 task (online accuracy %, 3 seed)
+
+| Biến thể | Lớp cố định | Lớp mới | Toàn bộ | γ cuối | W&B |
+|---|---|---|---|---|---|
+| γ = 1.0 | 8.12 ± 0.15 | 16.67 ± 0.19 | 12.39 ± 0.17 | 1.00000 | [s0](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-g1p0-s0) [s1](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-g1p0-s1) [s2](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-g1p0-s2) |
+| γ = 0.9999 | 1.89 ± 0.15 | 36.89 ± 0.62 | 19.39 ± 0.38 | 0.99990 | [s0](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-g0p9999-s0) [s1](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-g0p9999-s1) [s2](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-g0p9999-s2) |
+| γ = 0.9995 | 1.18 ± 0.08 | 27.85 ± 0.63 | 14.52 ± 0.32 | 0.99950 | [s0](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-g0p9995-s0) [s1](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-g0p9995-s1) [s2](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-g0p9995-s2) |
+| γ = 0.999 | 1.15 ± 0.11 | 20.74 ± 0.87 | 10.94 ± 0.41 | 0.99900 | [s0](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-g0p999-s0) [s1](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-g0p999-s1) [s2](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-g0p999-s2) |
+| γ học được | 1.31 ± 0.10 | 32.04 ± 0.99 | 16.68 ± 0.52 | 0.99952 | [s0](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-learned-s0) [s1](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-learned-s1) [s2](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-learned-s2) |
+
+## W3 — thời gian mỗi mẫu (ms, 1 luồng CPU, trung vị 5 lần đo) và bộ nhớ trạng thái
+
+| m | [Kalman, γ cố định](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w3-v1-kalmanfixed) | [Kalman, γ học được](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w3-v1-kalmanlearned) | [Bayesian Forgetting (nhóm cài)](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w3-v1-bayesforget) | [Online SGD tuyến tính](https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w3-v1-sgd) | Kalman / SGD | BF / Kalman | Bộ nhớ Kalman (MiB) |
+|---|---|---|---|---|---|---|---|
+| 64 | 0.225 | 0.473 | 0.137 | 0.035 | 6.4× | 0.6× | 0.08 |
+| 128 | 0.255 | 0.491 | 0.269 | 0.044 | 5.7× | 1.1× | 0.22 |
+| 256 | 0.298 | 0.572 | 1.050 | 0.064 | 4.7× | 3.5× | 0.70 |
+| 512 | 0.532 | 0.810 | 5.867 | 0.105 | 5.0× | 11.0× | 2.39 |
+| 1024 | 1.416 | 2.013 | 31.666 | 0.674 | 2.1× | 22.4× | 8.78 |
+| 2048 | 14.786 | 22.123 | 224.361 | 1.158 | 12.8× | 15.2× | 33.56 |

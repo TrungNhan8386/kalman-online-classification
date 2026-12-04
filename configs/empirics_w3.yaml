@@ -1,0 +1,13 @@
+# W3 (issue #5): wall-clock cost per example against the feature dimension.
+wandb:
+  entity: nhan-ng-hcmus
+  project: kalman-online-classification
+  base_url: https://forge.coreweave.com/wandb
+  tags: [empirics, W3]
+run_version: v1
+seed: 0
+num_classes: 100           # K of CIFAR-100
+dims: [64, 128, 256, 512, 1024, 2048]
+repeats: 5                 # median over repeats
+budget_s: 2.0              # time budget of one measurement
+max_examples: 2000
