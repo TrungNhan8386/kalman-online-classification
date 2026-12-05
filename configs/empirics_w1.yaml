@@ -1,0 +1,33 @@
+# W1 (issue #3): one shared gamma when only part of the weights drift.
+wandb:
+  entity: nhan-ng-hcmus
+  project: kalman-online-classification
+  base_url: https://forge.coreweave.com/wandb
+  tags: [empirics, W1]
+run_version: v1            # part of every run id; bump it to rerun without clashing ids
+
+synthetic:
+  seeds: [0, 1, 2, 3, 4]   # reported seeds
+  tune_seed: 100           # every gamma / learning rate is chosen on this seed only
+  num_steps: 6000
+  dim: 20
+  switch_every: 500        # drifting coordinates are redrawn every 500 steps
+  noise_var: 0.1           # true observation noise
+  s2_w_true: 1.0           # true weight variance
+  model: {s2_w: 1.0, s2: 0.1}   # well-specified model, so only gamma differs
+  drift_fracs: [0.0, 0.1, 0.25, 0.5, 0.75, 1.0]
+  gamma_grid: [1.0, 0.9995, 0.999, 0.998, 0.997, 0.995, 0.99, 0.98, 0.95, 0.9]
+  lr_grid: [0.0000003, 0.000001, 0.000003, 0.00001, 0.00003, 0.0001, 0.0003, 0.001, 0.003, 0.01, 0.03]
+
+cifar:
+  seeds: [0, 1, 2]
+  features_dir: features
+  chunk_size: 10
+  num_new_tasks: 5           # 50 new classes arrive in 5 tasks of 10 classes
+  stable_classes: even       # the 50 even labels are present throughout the stream
+  features: {bias: true, normalize: true, always_markov: true}
+  # Non-stationary hyperparameters of the reproduction (accuracy-selected, kf_learned),
+  # shared by every gamma so that only the forgetting differs.
+  hparams: {s2_w: 0.1, s2: 0.01, lr_alpha: 0.0}
+  fixed_gammas: [1.0, 0.9999, 0.9995, 0.999]
+  learned: {gamma_init: 0.999, lr_gamma: 0.001}

@@ -1,0 +1,16 @@
+variant,gamma,seed,acc_all,acc_stable,acc_new,final_gamma,acc_stable_per_task,wandb_url
+g1p0,1.0,0,0.1263,0.08332,0.16928,1.0,0.0222 0.0584 0.0868 0.1108 0.1384,https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-g1p0-s0
+g1p0,1.0,1,0.12278,0.08016,0.1654,1.0,0.0154 0.0482 0.0804 0.1154 0.1414,https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-g1p0-s1
+g1p0,1.0,2,0.12264,0.08,0.16528,1.0,0.0162 0.0566 0.0834 0.1050 0.1388,https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-g1p0-s2
+g0p9999,0.9999,0,0.1991,0.02092,0.37728,0.9999,0.0158 0.0250 0.0116 0.0388 0.0134,https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-g0p9999-s0
+g0p9999,0.9999,1,0.19218,0.01756,0.3668,0.9999,0.0110 0.0236 0.0078 0.0288 0.0166,https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-g0p9999-s1
+g0p9999,0.9999,2,0.19032,0.01812,0.36252,0.9999,0.0130 0.0200 0.0092 0.0314 0.0170,https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-g0p9999-s2
+g0p9995,0.9995,0,0.14954,0.01176,0.28732,0.9995,0.0120 0.0124 0.0080 0.0190 0.0074,https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-g0p9995-s0
+g0p9995,0.9995,1,0.14214,0.01092,0.27336,0.9995,0.0094 0.0124 0.0070 0.0162 0.0096,https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-g0p9995-s1
+g0p9995,0.9995,2,0.1438,0.0128,0.2748,0.9995,0.0098 0.0126 0.0102 0.0172 0.0142,https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-g0p9995-s2
+g0p999,0.999,0,0.11478,0.01028,0.21928,0.999,0.0094 0.0124 0.0082 0.0130 0.0084,https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-g0p999-s0
+g0p999,0.999,1,0.1049,0.0112,0.1986,0.999,0.0108 0.0102 0.0098 0.0146 0.0106,https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-g0p999-s1
+g0p999,0.999,2,0.10864,0.01288,0.2044,0.999,0.0100 0.0128 0.0118 0.0140 0.0158,https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-g0p999-s2
+learned,learned,0,0.17408,0.01376,0.3344,0.9995988839384522,0.0120 0.0134 0.0070 0.0276 0.0088,https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-learned-s0
+learned,learned,1,0.163,0.01168,0.31432,0.999758981286739,0.0104 0.0126 0.0056 0.0204 0.0094,https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-learned-s1
+learned,learned,2,0.16326,0.01392,0.3126,0.9992167120438525,0.0108 0.0156 0.0094 0.0202 0.0136,https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-online-classification/runs/w1cifar-v1-learned-s2
