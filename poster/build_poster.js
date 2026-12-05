@@ -12,11 +12,11 @@ const RUN = (id) => `https://forge.coreweave.com/wandb/nhan-ng-hcmus/kalman-onli
 
 const THEME = {
   name: "Kalman Poster", headFontFace: "Cambria", bodyFontFace: "Calibri",
-  colors: { dk1: "1B2A33", lt1: "FFFFFF", dk2: "0B3C49", lt2: "EEF4F5", accent1: "0B3C49", accent2: "F2A541",
-            accent3: "3E8E7E", accent4: "C8553D", accent5: "7A9EA8", accent6: "5B6770", hlink: "1F6F8B", folHlink: "1F6F8B" },
+  colors: { dk1: "1B2A33", lt1: "FFFFFF", dk2: "0B2F5B", lt2: "EEF3F9", accent1: "0B2F5B", accent2: "F2A541",
+            accent3: "1565A7", accent4: "C8553D", accent5: "7F9CC0", accent6: "5B6770", hlink: "1565A7", folHlink: "1565A7" },
 };
-const HEX = { teal: "0B3C49", amber: "F2A541", green: "3E8E7E", red: "C8553D", grid: "C9D6D9", muted: "5B6770",
-              ink: "1B2A33", tint: "EEF4F5", cream: "FDF3E3", mint: "E7F2EF", rose: "FBEDEA", white: "FFFFFF" };
+const HEX = { teal: "1565A7", amber: "F2A541", green: "1565A7", red: "C8553D", grid: "C8D5E6", muted: "5B6770",
+              ink: "1B2A33", tint: "EEF3F9", cream: "FDF3E3", mint: "DCEAF8", rose: "FBEDEA", white: "FFFFFF" };
 
 const pres = new pptxgen();
 pres.defineLayout({ name: "A2P", width: 16.54, height: 23.39 });
