@@ -1,0 +1,30 @@
+# W2 (issue #4): does a learned gamma really return to 1 on data that never change?
+seeds: [0, 1, 2, 3, 4]          # synthetic runs; CIFAR uses cifar.seeds
+wandb:
+  entity: nhan-ng-hcmus
+  project: kalman-online-classification
+  tags: [empirics, W2]
+run_prefix: v1                  # part of every fixed W&B run id (w2syn-v1-..., w2cifar-v1-...)
+synthetic:                      # stationary linear regression, well specified at sigma_mult = 1
+  dim: 20
+  num_steps: 5000
+  s2_true: 0.25
+  s2_w: 0.05                    # prior (and true) weight variance, 1/dim
+  sigma_mult: [0.1, 0.25, 0.5, 1.0, 2.0, 4.0]   # model sigma^2 = mult * s2_true
+  rho: [0.01, 0.1, 1.0]         # SGD learning rate of delta
+  fix_rho: 0.1                  # rho used by fix (a) and by the learned filter inside fix (b)
+  lr_eta: 0.01                  # SGD learning rate of log sigma^2 in fix (a)
+  tail_fraction: 0.2            # "tail" = last 20% of the stream
+drift:                          # abrupt weight changes, to check that fix (b) still adapts
+  num_steps: 6000
+  switch_every: 1000
+  sigma_mult: [1.0, 0.5]
+  rho: 0.1
+  lr_eta: 0.01
+  share: [0.0, 0.01]            # fixed-share rate of the mixture
+  window: 100                   # steps after each change over which adaptation is measured
+cifar:                          # stationary CIFAR-100 stream, fixed ResNet-18 features
+  seeds: [0, 1, 2]
+  s2: [0.003, 0.01, 0.03, 0.1, 0.3]
+  features_dir: features
+  base_config: configs/cifar100.yaml
